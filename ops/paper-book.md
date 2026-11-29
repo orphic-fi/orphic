@@ -1,18 +1,18 @@
 # Paper book, junior strategies
 
-Marked 2026-11-29T15:47:56Z, 7.96 days since 2026-11-21T16:51:00Z. $45 paper per line. All figures are estimates from onchain state; nothing is sent, nothing is promised. Annualised = simple, return × 365 / days, and means little this early.
+Marked 2026-11-29T16:03:15Z, 7.97 days since 2026-11-21T16:51:00Z. $45 paper per line. All figures are estimates from onchain state; nothing is sent, nothing is promised. Annualised = simple, return × 365 / days, and means little this early.
 
 | Strategy | Equity | Fees or yield | Total return | Annualised | Hold same tokens | Note |
 |---|---|---|---|---|---|---|
-| Nest ±10%, Circuit Ranger (live paper) | $45.17 | $0.7967 (1.764%, 80.9%/yr) | 0.006% | 0.3% | $46.71 (3.423%) | in range -235650..-233640, 4 ranges, HYPE 64.55 |
-| Nest ±20%, own rule | $46.73 | $0.4275 (0.950%, 43.6%/yr) | 3.838% | 176.1% | $46.54 (3.422%) | in range -237550..-233480, 1 range, HYPE 64.55 |
-| Project X 0.05% ±10%, own rule | $45.98 | $1.5131 (3.362%, 154.3%/yr) | 2.174% | 99.7% | $46.49 (3.305%) | in range -235680..-233660, 4 ranges, HYPE 64.66 |
-| Project X 0.05% ±20%, own rule | $47.02 | $0.7531 (1.674%, 76.8%/yr) | 4.479% | 205.5% | $46.49 (3.305%) | in range -237510..-233440, 1 range, HYPE 64.66 |
-| Project X 0.3% ±10%, own rule | $46.18 | $1.7089 (3.798%, 174.2%/yr) | 2.616% | 120.0% | $46.57 (3.490%) | in range -235620..-233580, 4 ranges, HYPE 64.74 |
-| Project X 0.05% ±20% + $HYPE short on Hypercore, own rule | $44.91 | $0.6155 (1.368%, 62.7%/yr) | -0.208% | -9.5% | $45.00 (0.000%) | LP fees $0.6276 + funding $0.0302 − hedge fees $0.0424 (56 trades); short 0.2306 vs LP 0.2221 HYPE; lowest margin 34% of short (maintenance 5.0%); 1 range; hold = $45 USDC |
-| Project X 0.3% ±10% + $HYPE short on Hypercore, own rule | $44.95 | $1.3473 (2.994%, 137.4%/yr) | -0.115% | -5.3% | $45.00 (0.000%) | LP fees $1.4147 + funding $0.0347 − hedge fees $0.1020 (93 trades); short 0.3323 vs LP 0.3072 HYPE; lowest margin 28% of short (maintenance 5.0%); 4 ranges; hold = $45 USDC |
+| Nest ±10%, Circuit Ranger (live paper) | $45.26 | $0.7984 (1.768%, 81.0%/yr) | 0.213% | 9.7% | $46.80 (3.626%) | in range -235650..-233640, 4 ranges, HYPE 64.80 |
+| Nest ±20%, own rule | $46.79 | $0.4284 (0.952%, 43.6%/yr) | 3.979% | 182.3% | $46.63 (3.626%) | in range -237550..-233480, 1 range, HYPE 64.80 |
+| Project X 0.05% ±10%, own rule | $46.07 | $1.5152 (3.367%, 154.3%/yr) | 2.373% | 108.7% | $46.58 (3.512%) | in range -235680..-233660, 4 ranges, HYPE 64.91 |
+| Project X 0.05% ±20%, own rule | $47.08 | $0.7553 (1.678%, 76.9%/yr) | 4.627% | 212.0% | $46.58 (3.512%) | in range -237510..-233440, 1 range, HYPE 64.91 |
+| Project X 0.3% ±10%, own rule | $46.19 | $1.7093 (3.798%, 174.0%/yr) | 2.636% | 120.8% | $46.58 (3.509%) | in range -235620..-233580, 4 ranges, HYPE 64.77 |
+| Project X 0.05% ±20% + $HYPE short on Hypercore, own rule | $44.90 | $0.6171 (1.371%, 62.8%/yr) | -0.212% | -9.7% | $45.00 (0.000%) | LP fees $0.6294 + funding $0.0304 − hedge fees $0.0427 (57 trades); short 0.2179 vs LP 0.2167 HYPE; lowest margin 34% of short (maintenance 5.0%); 1 range; hold = $45 USDC |
+| Project X 0.3% ±10% + $HYPE short on Hypercore, own rule | $44.95 | $1.3471 (2.994%, 137.2%/yr) | -0.117% | -5.4% | $45.00 (0.000%) | LP fees $1.4150 + funding $0.0349 − hedge fees $0.1028 (94 trades); short 0.3062 vs LP 0.3062 HYPE; lowest margin 28% of short (maintenance 5.0%); 4 ranges; hold = $45 USDC |
 | HLP (Hypercore vault) | $45.00 | $-0.0007 (-0.002%, -0.1%/yr) | -0.002% | -0.1% | $45.00 (0.000%) | Hypercore reports 13.3% APR trailing; 4-day exit |
-| Felix USDC, hold | $45.04 | $0.0400 (0.089%, 4.1%/yr) | 0.089% | 4.1% | $45.00 (0.000%) | price per share, Morpho vault |
+| Felix USDC, hold | $45.04 | $0.0401 (0.089%, 4.1%/yr) | 0.089% | 4.1% | $45.00 (0.000%) | price per share, Morpho vault |
 | HyperLend USDC, hold | $45.04 | $0.0411 (0.091%, 4.2%/yr) | 0.091% | 4.2% | $45.00 (0.000%) | liquidity index; supply APY now 3.92% |
 | Lending rotation, Felix or HyperLend (0.5 pt rule, no gas) | $45.04 | $0.0409 (0.091%, 4.2%/yr) | 0.091% | 4.2% | $45.00 (0.000%) | in hyperlend, 1 move; Felix 4.08% realised 24h, HyperLend 3.92% posted |
 
