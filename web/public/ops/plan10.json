@@ -1,0 +1,16 @@
+{
+  "name": "Old junior: claim matured exit to 0x2DBE",
+  "deployer": "0x2DBE1Ba83084dAF698Acea79CBAfe0493f42FecC",
+  "chainId": 999,
+  "script": "manual",
+  "steps": [
+    {
+      "title": "claimExit on old junior",
+      "what": "Pays your matured exit (80 shares, about 80.2 USDC, estimate) from the old junior to this wallet. Sends nothing out of your wallet.",
+      "to": "0x20D5F4f78858D257eA047EB5F47773E361697F2E", "data": "0x3ce40ce0", "value": "0x0", "gas": "0x30d40",
+      "readbacks": [ { "label": "exit request cleared", "to": "0x20D5F4f78858D257eA047EB5F47773E361697F2E", "data": "0x0acafefe0000000000000000000000002dbe1ba83084daf698acea79cbafe0493f42fecc", "expect": "0x000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" },
+                     { "label": "USDC balance of 0x2DBE > 0", "to": "0xb88339CB7199b77E23DB6E890353E22632Ba630f", "data": "0x70a082310000000000000000000000002dbe1ba83084daf698acea79cbafe0493f42fecc" } ]
+    }
+  ],
+  "verify": []
+}
