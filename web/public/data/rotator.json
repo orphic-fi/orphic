@@ -1,8 +1,8 @@
 {
-  "runAt": "2026-11-29T23:16:59.903Z",
+  "runAt": "2026-11-29T23:59:39.347Z",
   "mode": "live",
-  "vaultUsd": 316.81055,
-  "bookApy": 0.04449083510581125,
+  "vaultUsd": 316.811634,
+  "bookApy": 0.04295496583179217,
   "decision": {
     "move": false,
     "reason": "no deltas above the dust threshold",
@@ -11,45 +11,45 @@
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 0.00 USDC (4.11%), HyperLend 0.00 USDC (3.91%), idle 11.00 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 0.00 USDC (3.97%), HyperLend 0.00 USDC (3.91%), idle 11.00 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 11,
     "felixUsdc": 0,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
-    "called": false,
-    "note": "senior accrued 22.8h ago"
+    "called": true,
+    "note": "accrueInterest sent: senior last accrued 23.5h ago, 4238341003962535 fee shares pending"
   },
   "juniorSync": {
-    "called": false,
-    "note": "senior supply unchanged; syncSenior not needed"
+    "called": true,
+    "note": "syncSenior sent"
   },
   "alerts": [],
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.49094782039297624,
-      "rate": 0.04623853726567115
+      "share": 0.49094788293033453,
+      "rate": 0.04455623006759333
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.10163973390406349,
-      "rate": 0.04610217586792434
+      "share": 0.10163974596968241,
+      "rate": 0.04453798463177225
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.2023044781810454,
-      "rate": 0.04609383305789958
+      "share": 0.20230450564829952,
+      "rate": 0.044566927258682366
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.03512080958162536,
-      "rate": 0.02243877883791572
+      "share": 0.03512075254155597,
+      "rate": 0.02238350546518192
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16998715794028957,
-      "rate": 0.04112814339162588
+      "share": 0.16998711291012752,
+      "rate": 0.039715562582429476
     }
   ]
 }
