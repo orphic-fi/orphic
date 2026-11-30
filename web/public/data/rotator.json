@@ -1,8 +1,8 @@
 {
-  "runAt": "2026-11-30T09:17:24.029Z",
+  "runAt": "2026-11-30T10:17:22.605Z",
   "mode": "live",
-  "vaultUsd": 316.825688,
-  "bookApy": 0.04228182050113848,
+  "vaultUsd": 316.827186,
+  "bookApy": 0.04226538475083139,
   "decision": {
     "move": false,
     "reason": "no deltas above the dust threshold",
@@ -18,7 +18,7 @@
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 9.3h ago"
+    "note": "senior accrued 10.3h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.4909487137292983,
-      "rate": 0.04392942400912672
+      "share": 0.49094880386937506,
+      "rate": 0.04391255050081881
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.10163990238064281,
-      "rate": 0.04375708211942902
+      "share": 0.10163992050858918,
+      "rate": 0.04373464759133709
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.20230481753108354,
-      "rate": 0.043749799990531774
+      "share": 0.20230484892795786,
+      "rate": 0.04373722396720683
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.03512001526845891,
-      "rate": 0.022183318654753276
+      "share": 0.03511993759272918,
+      "rate": 0.022163108439616174
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16998655109051636,
-      "rate": 0.03904654160791768
+      "share": 0.16998649225764356,
+      "rate": 0.0390311308996002
     }
   ]
 }
