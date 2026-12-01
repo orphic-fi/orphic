@@ -906,3 +906,5 @@ Recording position marks ran past its database time limit (requestId=a201e662-c2
 2026-12-01T23:00:46Z success | In range (-6.5176% to 14.4072%), worth $27.971471224776235902; holding.
 2026-12-01T23:16:12Z success | In range (-6.3211% to 14.6477%), worth $28.406276402736211413; holding.
 2026-12-01T23:31:38Z success | In range (-6.3211% to 14.6477%), worth $28.4544752229349357; holding.
+2026-12-01T23:47:03Z error | Run failed:
+Recording position marks ran past its database time limit (requestId=d5fbe0c6-378d-45b1-adee-eed4441fd735)
