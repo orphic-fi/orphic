@@ -15369,7 +15369,7 @@ async function readHlpInputs(ctx, venue, fetchFn, nowTs) {
   ]);
   const activated = existsRaw.data ? decodeAbiParameters([{ type: "bool" }], existsRaw.data)[0] : false;
   const mine = equities.find((e) => e.vaultAddress.toLowerCase() === HLP_VAULT);
-  const m = mode === "unifiedAccount" ? "unified" : mode === "standard" || mode === "disabled" ? "standard" : "unknown";
+  const m = mode === "unifiedAccount" ? "unified" : mode === "standard" || mode === "disabled" || mode === "default" ? "standard" : "unknown";
   return {
     now: nowTs,
     flightEnds: Number(flightEnds),
@@ -15951,7 +15951,7 @@ var senior_default = {
   feeRouter: "0xC2d2C5e56798Bfd0EEc67EEC12ddC2b521b1aA37",
   junior: "0xF293D890De6755aB40B8cbD60872aa00351796CE",
   juniorLegacy: ["0x20D5F4f78858D257eA047EB5F47773E361697F2E"],
-  juniorVenues: { hyperlend: { junior: "0xF293D890De6755aB40B8cbD60872aa00351796CE", pool: "0x00A89d7a5A02160f20150EbEA7a2b5E4879A1A8b", aToken: "0x744E4f26ee30213989216E1632D9BE3547C4885b", maxFraction: 0.2 } },
+  juniorVenues: { hyperlend: { junior: "0xF293D890De6755aB40B8cbD60872aa00351796CE", pool: "0x00A89d7a5A02160f20150EbEA7a2b5E4879A1A8b", aToken: "0x744E4f26ee30213989216E1632D9BE3547C4885b", maxFraction: 0.2 }, hlp: { junior: "0xF293D890De6755aB40B8cbD60872aa00351796CE", adapter: "0xae21c1811b8B419C5F5729b2a2ee432FF935bF46", maxFraction: 0.35, minSizeUsdc: 50, minEdge: 0.03 } },
   orph: "0xTODO",
   poolId: "0xTODO",
   uniswapStateView: "0x1656326235cb9E34Cb58CaDe53AE30789AB32A1A",
