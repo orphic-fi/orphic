@@ -28,6 +28,7 @@ import {HLConversions} from "@hyper-evm-lib/src/common/HLConversions.sol";
 contract HlpAdapter is ERC4626 {
     uint256 public constant FLIGHT = 5 minutes; // observed landing 2 to 30 s; generous on purpose
     uint64 public constant MIN_VAULT_DEPOSIT = 5e6; // Hyperliquid silently drops vault deposits under 5 USDC
+    uint256 public constant MIN_FIRST_DEPOSIT = 1e6; // first deposit into an empty leg: at least 1 USDC
     uint64 internal constant USDC_TOKEN = HLConstants.USDC_TOKEN_INDEX;
 
     address public immutable junior;
@@ -64,9 +65,19 @@ contract HlpAdapter is ERC4626 {
     /* VALUATION */
 
     /// @notice Reverts while a Core step is in the air (see contract notes), never returns a partial number.
+    ///         With no shares out it reports 0: the 1 USDC that Core activation leaves here, or any other gift that
+    ///         arrives before junior's first deposit, then cannot set the share price. Junior's first deposit is
+    ///         priced at the clean rate and every such gift becomes junior's the moment junior holds shares.
     function totalAssets() public view override returns (uint256) {
         if (block.timestamp < flightEnds) revert InFlight(flightEnds);
+        if (totalSupply() == 0) return 0;
         return IERC20(asset()).balanceOf(address(this)) + coreAssets();
+    }
+
+    /// @dev 6 extra share decimals (OpenZeppelin's own mitigation): one share is 1e-12 USDC, so rounding on any
+    ///      deposit or withdraw costs at most a few wei, whatever arrives as a gift later.
+    function _decimalsOffset() internal pure override returns (uint8) {
+        return 6;
     }
 
     /// @notice USDC this contract holds on HyperCore, 6 decimals: spot + perp withdrawable + HLP equity.
@@ -107,6 +118,8 @@ contract HlpAdapter is ERC4626 {
 
     function _deposit(address caller, address receiver, uint256 assets, uint256 shares) internal override {
         if (caller != junior || receiver != junior) revert OnlyJunior();
+        // A first deposit of at least 1 USDC keeps OpenZeppelin's virtual shares under one millionth of the leg.
+        if (totalSupply() == 0 && assets < MIN_FIRST_DEPOSIT) revert BelowMinimum();
         super._deposit(caller, receiver, assets, shares);
     }
 

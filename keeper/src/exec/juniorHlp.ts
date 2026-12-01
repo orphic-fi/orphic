@@ -94,7 +94,9 @@ export async function readHlpInputs(ctx: JuniorRotateCtx, venue: HlpVenue, fetch
   ]);
   const activated = existsRaw.data ? decodeAbiParameters([{ type: "bool" }], existsRaw.data)[0] : false;
   const mine = equities.find((e) => e.vaultAddress.toLowerCase() === HLP_VAULT);
-  const m: HlpMode = mode === "unifiedAccount" ? "unified" : mode === "standard" || mode === "disabled" ? "standard" : "unknown";
+  // "default" is an account that never chose a mode: separate spot and perp balances. HLP's own account reports
+  // "default" and holds its USDC on perp; the adapter after activation reports "default" with spot 1, perp 0.
+  const m: HlpMode = mode === "unifiedAccount" ? "unified" : mode === "standard" || mode === "disabled" || mode === "default" ? "standard" : "unknown";
   return {
     now: nowTs,
     flightEnds: Number(flightEnds),
