@@ -820,3 +820,4 @@ Recording position marks ran past its database time limit (requestId=a201e662-c2
 2026-12-01T01:09:39Z success | In range (-12.8286% to 6.577%), worth $13.665654581276800068; holding.
 2026-12-01T01:24:58Z success | In range (-12.9157% to 6.4705%), worth $13.420281713078812551; holding.
 2026-12-01T01:40:17Z success | In range (-12.8199% to 6.5876%), worth $13.621219286285098875; holding.
+2026-12-01T01:49:42Z error | The local engine could not migrate its database
