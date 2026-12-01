@@ -61,7 +61,11 @@ export interface SeniorConfig {
   morphoApi: string;
   hyperlendApi: string;
   /** Junior's lender venue (v1.2+). Absent for junior v1 and v1.1, which have Felix only. */
-  juniorVenues?: { hyperlend?: { junior: Address; pool: Address; aToken: Address; maxFraction: number } };
+  juniorVenues?: {
+    hyperlend?: { junior: Address; pool: Address; aToken: Address; maxFraction: number };
+    /** HlpAdapter leg (junior v1.2+). minSizeUsdc: smallest leg worth its fixed Core costs; minEdge: HLP over lending needed to add. */
+    hlp?: { junior: Address; adapter: Address; maxFraction: number; minSizeUsdc: number; minEdge: number };
+  };
   vault: Address | "0xTODO";
   /** JuniorVault. Skipped entirely while a placeholder. */
   junior: Address | "0xTODO";

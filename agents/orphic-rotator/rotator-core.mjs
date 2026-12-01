@@ -1302,8 +1302,8 @@ var init_encoding = __esm({
   "node_modules/viem/_esm/errors/encoding.js"() {
     init_base();
     IntegerOutOfRangeError = class extends BaseError2 {
-      constructor({ max, min, signed, size: size3, value }) {
-        super(`Number "${value}" is not in safe ${size3 ? `${size3 * 8}-bit ${signed ? "signed" : "unsigned"} ` : ""}integer range ${max ? `(${min} to ${max})` : `(above ${min})`}`, { name: "IntegerOutOfRangeError" });
+      constructor({ max: max2, min: min2, signed, size: size3, value }) {
+        super(`Number "${value}" is not in safe ${size3 ? `${size3 * 8}-bit ${signed ? "signed" : "unsigned"} ` : ""}integer range ${max2 ? `(${min2} to ${max2})` : `(above ${min2})`}`, { name: "IntegerOutOfRangeError" });
       }
     };
     InvalidBytesBooleanError = class extends BaseError2 {
@@ -1365,8 +1365,8 @@ function hexToBigInt(hex, opts = {}) {
   if (!signed)
     return value;
   const size3 = (hex.length - 2) / 2;
-  const max = (1n << BigInt(size3) * 8n - 1n) - 1n;
-  if (value <= max)
+  const max2 = (1n << BigInt(size3) * 8n - 1n) - 1n;
+  if (value <= max2)
     return value;
   return value - BigInt(`0x${"f".padStart(size3 * 2, "f")}`) - 1n;
 }
@@ -1570,9 +1570,9 @@ function aexists(instance, checkFinished = true) {
 }
 function aoutput(out, instance) {
   abytes(out);
-  const min = instance.outputLen;
-  if (out.length < min) {
-    throw new Error("digestInto() expects output buffer of length at least " + min);
+  const min2 = instance.outputLen;
+  if (out.length < min2) {
+    throw new Error("digestInto() expects output buffer of length at least " + min2);
   }
 }
 var init_assert = __esm({
@@ -2323,12 +2323,12 @@ function encodeBool(value) {
 }
 function encodeNumber(value, { signed, size: size3 = 256 }) {
   if (typeof size3 === "number") {
-    const max = 2n ** (BigInt(size3) - (signed ? 1n : 0n)) - 1n;
-    const min = signed ? -max - 1n : 0n;
-    if (value > max || value < min)
+    const max2 = 2n ** (BigInt(size3) - (signed ? 1n : 0n)) - 1n;
+    const min2 = signed ? -max2 - 1n : 0n;
+    if (value > max2 || value < min2)
       throw new IntegerOutOfRangeError({
-        max: max.toString(),
-        min: min.toString(),
+        max: max2.toString(),
+        min: min2.toString(),
         signed,
         size: size3 / 8,
         value: value.toString()
@@ -4055,9 +4055,9 @@ function aexists2(instance, checkFinished = true) {
 }
 function aoutput2(out, instance) {
   abytes2(out);
-  const min = instance.outputLen;
-  if (out.length < min) {
-    throw new Error("digestInto() expects output buffer of length at least " + min);
+  const min2 = instance.outputLen;
+  if (out.length < min2) {
+    throw new Error("digestInto() expects output buffer of length at least " + min2);
   }
 }
 var init_assert2 = __esm({
@@ -4620,12 +4620,12 @@ function utf8ToBytes3(str) {
     throw new Error("string expected");
   return new Uint8Array(new TextEncoder().encode(str));
 }
-function inRange(n, min, max) {
-  return isPosBig(n) && isPosBig(min) && isPosBig(max) && min <= n && n < max;
+function inRange(n, min2, max2) {
+  return isPosBig(n) && isPosBig(min2) && isPosBig(max2) && min2 <= n && n < max2;
 }
-function aInRange(title, n, min, max) {
-  if (!inRange(n, min, max))
-    throw new Error("expected valid " + title + ": " + min + " <= n < " + max + ", got " + n);
+function aInRange(title, n, min2, max2) {
+  if (!inRange(n, min2, max2))
+    throw new Error("expected valid " + title + ": " + min2 + " <= n < " + max2 + ", got " + n);
 }
 function bitLen(n) {
   let len;
@@ -7959,14 +7959,14 @@ async function scheduleMulticall(client, args) {
       return size3 > batchSize * 2;
     },
     fn: async (requests) => {
-      const calls = requests.map((request) => ({
+      const calls2 = requests.map((request) => ({
         allowFailure: true,
         callData: request.data,
         target: request.to
       }));
       const calldata = encodeFunctionData({
         abi: multicall3Abi,
-        args: [calls],
+        args: [calls2],
         functionName: "aggregate3"
       });
       const data2 = await client.request({
@@ -7981,7 +7981,7 @@ async function scheduleMulticall(client, args) {
       });
       return decodeFunctionResult({
         abi: multicall3Abi,
-        args: [calls],
+        args: [calls2],
         functionName: "aggregate3",
         data: data2 || "0x"
       });
@@ -12402,10 +12402,10 @@ async function multicall(client, parameters) {
       ];
     }
   }
-  const aggregate3Results = await Promise.allSettled(chunkedCalls.map((calls) => getAction(client, readContract, "readContract")({
+  const aggregate3Results = await Promise.allSettled(chunkedCalls.map((calls2) => getAction(client, readContract, "readContract")({
     abi: multicall3Abi,
     address: multicallAddress,
-    args: [calls],
+    args: [calls2],
     blockNumber,
     blockTag,
     functionName: "aggregate3",
@@ -13474,6 +13474,7 @@ function createWalletClient(parameters) {
 var zeroAddress = "0x0000000000000000000000000000000000000000";
 
 // node_modules/viem/_esm/index.js
+init_decodeAbiParameters();
 init_encodeAbiParameters();
 init_encodeFunctionData();
 init_keccak256();
@@ -15248,6 +15249,207 @@ async function juniorWeekly(ctx) {
   return result;
 }
 
+// src/engine/juniorHlp.ts
+var fmt3 = (v) => `${(Number(v) / 1e6).toFixed(2)} USDC`;
+var pct3 = (r) => `${(r * 100).toFixed(2)}%`;
+var min = (a, b) => a < b ? a : b;
+var max = (a, b) => a > b ? a : b;
+function hlpTarget(i, p) {
+  const leg = i.adapterIdle + i.spot + i.perp + i.equity;
+  const book = i.juniorIdle + i.felixAssets + i.hlAssets + leg;
+  const deployable = book > i.reserve ? book - i.reserve : 0n;
+  if (i.hlpRate < i.lendRate) return { target: 0n, why: `HLP ${pct3(i.hlpRate)} below lending ${pct3(i.lendRate)}` };
+  let target = BigInt(Math.floor(Number(deployable) * p.maxFraction));
+  const cap = deployable > i.pendingExitOwed ? deployable - i.pendingExitOwed : 0n;
+  if (target > cap) target = cap;
+  if (i.hlpRate - i.lendRate < p.minEdge && target > leg) target = leg;
+  if (target < p.minSize) return { target: 0n, why: `target ${fmt3(target)} under the ${fmt3(p.minSize)} minimum` };
+  return { target, why: `${p.maxFraction * 100}% of ${fmt3(deployable)} deployable, HLP ${pct3(i.hlpRate)} vs lending ${pct3(i.lendRate)}` };
+}
+function planHlp(i, p) {
+  const leg = i.adapterIdle + i.spot + i.perp + i.equity;
+  const hold = (reason, target2 = leg) => ({ step: { kind: "hold", reason }, leg, target: target2 });
+  if (i.now < i.flightEnds) return hold(`step in flight until ${new Date(i.flightEnds * 1e3).toISOString()}`);
+  if (i.now >= i.settleAt - p.settleGuardSecs) return hold("settle due or about to be: no Core step until it lands");
+  const { target, why } = hlpTarget(i, p);
+  if (!i.activated) return hold(target > 0n ? `adapter's Core account not activated (owner step); target would be ${fmt3(target)}` : `not activated; ${why}`, target);
+  const unlocked = i.now >= i.lockedUntil;
+  if (leg > target + p.minStep || target === 0n && leg - min(leg, i.equity) >= p.minStep) {
+    const why2 = target === 0n ? `unwinding (${why})` : `shrinking ${fmt3(leg)} toward ${fmt3(target)}`;
+    if (i.adapterIdle >= p.minStep) return { step: { kind: "redeem", amount: i.adapterIdle, reason: `${why2}: return ${fmt3(i.adapterIdle)} to junior` }, leg, target };
+    if (i.spot >= p.minStep + p.feeMargin) {
+      const amt = i.spot - p.feeMargin;
+      return { step: { kind: "toEvm", amount: amt, reason: `${why2}: bridge ${fmt3(amt)} home` }, leg, target };
+    }
+    if (i.perp >= p.minStep) return { step: { kind: "toSpot", amount: i.perp, reason: `${why2}: perp to spot` }, leg, target };
+    const need = leg - target;
+    const fromVault = min(need, i.equity > p.floor ? i.equity - p.floor : 0n);
+    if (fromVault >= p.minStep) {
+      if (!unlocked) return hold(`${why2}: HLP locked until ${new Date(i.lockedUntil * 1e3).toISOString()}`, target);
+      return { step: { kind: "fromHlp", amount: fromVault, reason: `${why2}: withdraw ${fmt3(fromVault)} from HLP` }, leg, target };
+    }
+    if (target === 0n && i.equity > 0n) return hold(`unwound down to the ${fmt3(i.equity)} HLP floor`, target);
+  }
+  const toVault = (amt, src) => amt >= p.floor ? { step: { kind: "toHlp", amount: amt, reason: `deposit ${fmt3(amt)} from ${src} into HLP (${why})` }, leg, target } : hold(`${fmt3(amt)} on ${src} is under the ${fmt3(p.floor)} HLP minimum`, target);
+  if (target > 0n) {
+    if (i.perp >= p.floor) return toVault(i.perp, "perp");
+    if (i.spot >= p.floor) {
+      if (i.mode === "unified") return toVault(i.spot, "spot");
+      if (i.mode === "standard") return { step: { kind: "toPerp", amount: i.spot, reason: `move ${fmt3(i.spot)} spot to perp for HLP` }, leg, target };
+      return hold("adapter account mode unknown: not moving spot", target);
+    }
+    if (i.adapterIdle >= p.minStep) return { step: { kind: "toCore", amount: i.adapterIdle, reason: `bridge ${fmt3(i.adapterIdle)} to Core (${why})` }, leg, target };
+    if (target > leg + p.minStep) {
+      const want = target - leg;
+      const spare = i.juniorIdle > i.reserve ? i.juniorIdle - i.reserve : 0n;
+      const fromFelix = want > spare ? min(want - spare, i.felixWithdrawable) : 0n;
+      const amount = min(want, spare + fromFelix);
+      if (amount >= max(p.minStep, p.floor)) return { step: { kind: "fund", amount, fromFelix, reason: `fund the leg with ${fmt3(amount)} toward ${fmt3(target)} (${why})` }, leg, target };
+      return hold(`want ${fmt3(want)} more in HLP but only ${fmt3(amount)} free`, target);
+    }
+  }
+  return hold(target === 0n ? why : `at target: leg ${fmt3(leg)}, target ${fmt3(target)} (${why})`, target);
+}
+
+// src/exec/juniorHlp.ts
+var HLP_VAULT = "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303";
+var SETTLE_INTERVAL = 7 * 86400 - 3600;
+var CORE_USER_EXISTS = "0x0000000000000000000000000000000000000810";
+var INFO = "https://api.hyperliquid.xyz/info";
+var adapterAbi2 = parseAbi([
+  "function flightEnds() view returns (uint256)",
+  "function FLIGHT() view returns (uint256)",
+  "function idle() view returns (uint256)",
+  "function deposit(uint256 assets, address receiver) returns (uint256)",
+  "function withdraw(uint256 assets, address receiver, address owner) returns (uint256)",
+  "function toCore(uint256 amount)",
+  "function toPerp(uint64 usd)",
+  "function toSpot(uint64 usd)",
+  "function toHlp(uint64 usd)",
+  "function fromHlp(uint64 usd)",
+  "function toEvm(uint256 amount)"
+]);
+var erc202 = parseAbi(["function approve(address spender, uint256 amount) returns (bool)"]);
+var erc46263 = parseAbi(["function withdraw(uint256 assets, address receiver, address owner) returns (uint256)"]);
+async function info(body, fetchFn) {
+  const res = await fetchFn(INFO, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+  if (!res.ok) throw new Error(`Hyperliquid info ${res.status}`);
+  return await res.json();
+}
+var usd6 = (s) => BigInt(Math.floor(Number(s ?? 0) * 1e6));
+async function readHlpRate(fetchFn) {
+  const d = await info({ type: "vaultDetails", vaultAddress: HLP_VAULT }, fetchFn);
+  const month = d.portfolio.find(([k]) => k === "month")?.[1];
+  let realised = null;
+  if (month && month.accountValueHistory.length > 1) {
+    const av = month.accountValueHistory.map(([, v]) => Number(v));
+    const pnl = month.pnlHistory.map(([, v]) => Number(v));
+    const days = Math.max(1, (month.accountValueHistory[av.length - 1][0] - month.accountValueHistory[0][0]) / 864e5);
+    const avg = av.reduce((a, b) => a + b, 0) / av.length;
+    realised = avg > 0 ? (pnl[pnl.length - 1] - pnl[0]) / avg * (365 / days) : null;
+  }
+  return { rate: realised === null ? Math.min(d.apr, 0) : Math.min(d.apr, realised), apr: d.apr, realised };
+}
+async function readHlpInputs(ctx, venue, fetchFn, nowTs) {
+  const c = ctx.client;
+  const a = venue.adapter;
+  const junior = ctx.cfg.junior;
+  const [flightEnds, adapterIdle, lastSettle, existsRaw, j, idleIn, spot, perps, equities, mode, rate] = await Promise.all([
+    c.readContract({ address: a, abi: adapterAbi2, functionName: "flightEnds" }),
+    c.readContract({ address: a, abi: adapterAbi2, functionName: "idle" }),
+    c.readContract({ address: junior, abi: juniorAbi, functionName: "lastSettle" }),
+    c.call({ to: CORE_USER_EXISTS, data: encodeAbiParameters([{ type: "address" }], [a]) }),
+    readJuniorInputs(ctx),
+    readIdleInputs(ctx),
+    info({ type: "spotClearinghouseState", user: a }, fetchFn),
+    info({ type: "clearinghouseState", user: a }, fetchFn),
+    info({ type: "userVaultEquities", user: a }, fetchFn),
+    info({ type: "userAbstraction", user: a }, fetchFn).catch(() => "unknown"),
+    readHlpRate(fetchFn)
+  ]);
+  const activated = existsRaw.data ? decodeAbiParameters([{ type: "bool" }], existsRaw.data)[0] : false;
+  const mine = equities.find((e) => e.vaultAddress.toLowerCase() === HLP_VAULT);
+  const m = mode === "unifiedAccount" ? "unified" : mode === "standard" || mode === "disabled" ? "standard" : "unknown";
+  return {
+    now: nowTs,
+    flightEnds: Number(flightEnds),
+    activated,
+    mode: m,
+    adapterIdle,
+    spot: usd6(spot.balances.find((b) => b.coin === "USDC")?.total),
+    perp: usd6(perps.withdrawable),
+    equity: usd6(mine?.equity),
+    lockedUntil: mine?.lockedUntilTimestamp ? Math.floor(mine.lockedUntilTimestamp / 1e3) : 0,
+    juniorIdle: j.idle,
+    reserve: j.reserve,
+    felixAssets: j.felixAssets,
+    felixWithdrawable: j.felixWithdrawable,
+    hlAssets: j.hlAssets,
+    hlWithdrawable: j.hlWithdrawable,
+    pendingExitOwed: idleIn.owedToMaturing,
+    settleAt: Number(lastSettle) + SETTLE_INTERVAL,
+    hlpRate: rate.rate,
+    lendRate: Math.max(j.felixRate, j.hlRate),
+    hlpApr: rate.apr,
+    hlpRealised: rate.realised
+  };
+}
+var HLP_DEFAULTS = { minStep: 1000000n, floor: 5000000n, feeMargin: 1050000n, settleGuardSecs: 1800, flightSecs: 300 };
+function calls(ctx, venue, plan) {
+  const s = plan.step;
+  const a = venue.adapter;
+  const junior = ctx.cfg.junior;
+  if (s.kind === "hold") return [];
+  const amt = (Number(s.amount) / 1e6).toFixed(2);
+  switch (s.kind) {
+    case "fund": {
+      const out = [];
+      if (s.fromFelix > 0n) {
+        const felix = ctx.cfg.felix.address;
+        out.push({ target: felix, data: encodeFunctionData({ abi: erc46263, functionName: "withdraw", args: [s.fromFelix, junior, junior] }), label: `withdraw ${(Number(s.fromFelix) / 1e6).toFixed(2)} USDC from Felix for HLP` });
+      }
+      out.push({ target: ctx.cfg.usdc, data: encodeFunctionData({ abi: erc202, functionName: "approve", args: [a, s.amount] }), label: `approve ${amt} USDC to the HLP leg` });
+      out.push({ target: a, data: encodeFunctionData({ abi: adapterAbi2, functionName: "deposit", args: [s.amount, junior] }), label: `deposit ${amt} USDC into the HLP leg` });
+      return out;
+    }
+    case "redeem":
+      return [{ target: a, data: encodeFunctionData({ abi: adapterAbi2, functionName: "withdraw", args: [s.amount, junior, junior] }), label: `return ${amt} USDC from the HLP leg to junior` }];
+    case "toCore":
+    case "toEvm":
+      return [{ target: a, data: encodeFunctionData({ abi: adapterAbi2, functionName: s.kind, args: [s.amount] }), label: `${s.kind} ${amt} USDC` }];
+    default:
+      return [{ target: a, data: encodeFunctionData({ abi: adapterAbi2, functionName: s.kind, args: [s.amount] }), label: `${s.kind} ${amt} USDC` }];
+  }
+}
+async function stepJuniorHlp(ctx, venue, fetchFn, nowTs) {
+  const log = ctx.log ?? (() => void 0);
+  if (!venue) return { checked: false, action: "skipped", note: "no HLP leg configured for this junior" };
+  if (venue.junior.toLowerCase() !== ctx.cfg.junior.toLowerCase()) return { checked: false, action: "skipped", note: "HLP leg belongs to another junior" };
+  if (!ctx.client) return { checked: false, action: "skipped", note: "no RPC client" };
+  const i = await readHlpInputs(ctx, venue, fetchFn, nowTs);
+  const params = { maxFraction: venue.maxFraction, minSize: BigInt(Math.round(venue.minSizeUsdc * 1e6)), minEdge: venue.minEdge, ...HLP_DEFAULTS };
+  const plan = planHlp(i, params);
+  const n = (v) => Number(v) / 1e6;
+  const inputs = { legUsdc: n(plan.leg), targetUsdc: n(plan.target), adapterIdle: n(i.adapterIdle), spot: n(i.spot), perp: n(i.perp), equity: n(i.equity), lockedUntil: i.lockedUntil, mode: i.mode, activated: i.activated, hlpRate: i.hlpRate, hlpApr: i.hlpApr, lendRate: i.lendRate };
+  if (plan.step.kind === "hold") {
+    log(`junior HLP: hold (${plan.step.reason})`);
+    return { checked: true, action: "hold", plan, inputs, note: plan.step.reason };
+  }
+  const steps = calls(ctx, venue, plan);
+  const verb = `${plan.step.reason}: ${steps.map((s) => s.label).join("; ")}`;
+  if (ctx.dryRun) {
+    log(`junior HLP: would ${verb} (dry-run)`);
+    return { checked: true, action: "move", plan, inputs, note: `dry-run: would ${verb}` };
+  }
+  const hashes = [];
+  for (const s of steps) {
+    const calldata = encodeFunctionData({ abi: juniorAbi, functionName: "execute", args: [s.target, s.data] });
+    hashes.push(await sendCall(ctx, ctx.cfg.junior, calldata, `junior.execute: ${s.label}`));
+  }
+  log(`junior HLP: ${verb}; sent ${hashes.join(", ")}`);
+  return { checked: true, action: "move", plan, inputs, txHashes: hashes, note: verb };
+}
+
 // src/exec/spend.ts
 import { existsSync as existsSync2, mkdirSync as mkdirSync2, appendFileSync, readFileSync as readFileSync3 } from "node:fs";
 import { resolve as resolve3 } from "node:path";
@@ -15474,15 +15676,15 @@ function bookApy(proposal) {
   return { current, proposed };
 }
 function humanSummary(report) {
-  const pct3 = (x) => `${(x * 100).toFixed(2)}%`;
+  const pct4 = (x) => `${(x * 100).toFixed(2)}%`;
   const usd = (x) => `$${x.toLocaleString("en-US", { maximumFractionDigits: 0 })}`;
   const out = [];
   for (const a of report.alerts) out.push(`WARNING: ${a}`);
-  out.push(`[${report.mode}] vault ${usd(report.inputs.state.totalAssets)} (${report.inputs.state.source}), idle ${pct3(report.inputs.state.idle / (report.inputs.state.totalAssets || 1))}`);
-  out.push(`book APY now ${pct3(report.bookApy.current)}, proposed ${pct3(report.bookApy.proposed)}`);
+  out.push(`[${report.mode}] vault ${usd(report.inputs.state.totalAssets)} (${report.inputs.state.source}), idle ${pct4(report.inputs.state.idle / (report.inputs.state.totalAssets || 1))}`);
+  out.push(`book APY now ${pct4(report.bookApy.current)}, proposed ${pct4(report.bookApy.proposed)}`);
   for (const l of report.proposal.lines) {
     const arrow = Math.abs(l.delta) < 1 ? "=" : l.delta > 0 ? "+" : "-";
-    out.push(`  ${arrow} ${l.label.padEnd(20)} ${pct3(l.currentAmount / (report.proposal.totalAssets || 1)).padStart(7)} -> ${pct3(l.weight).padStart(7)}  rate ${pct3(l.currentRate)} -> ${pct3(l.projectedRate)}`);
+    out.push(`  ${arrow} ${l.label.padEnd(20)} ${pct4(l.currentAmount / (report.proposal.totalAssets || 1)).padStart(7)} -> ${pct4(l.weight).padStart(7)}  rate ${pct4(l.currentRate)} -> ${pct4(l.projectedRate)}`);
   }
   for (const e of report.proposal.excluded) out.push(`  x excluded ${e.key.slice(0, 12)}.. : ${e.reason}`);
   out.push(`decision: ${report.decision.move ? "MOVE" : "HOLD"}; ${report.decision.reason}`);
@@ -15637,6 +15839,7 @@ async function run(opts, cfg = loadConfig(opts.configPath), deps = {}) {
     }
   }
   let juniorIdle;
+  let juniorHlp;
   if (opts.weekly || juniorWeeklyResult?.settleDue) {
     juniorIdle = { checked: false, action: "skipped", note: "settle tick: rotation deferred to the next hour" };
   } else {
@@ -15646,6 +15849,12 @@ async function run(opts, cfg = loadConfig(opts.configPath), deps = {}) {
       const hl = hlCfg && hlCfg.junior.toLowerCase() === cfg.junior.toLowerCase() ? hlCfg : void 0;
       const dailyCap = cfg.economics.dailyCostCapUsd ?? 0;
       const spentNow = spentSince(opts.opsDir ? readSpend(opts.opsDir) : [], nowTs - 24 * 3600);
+      try {
+        juniorHlp = await stepJuniorHlp({ ...jctx, log, felixRate: morpho.felix.netApy, gasCostUsdPerAction, hyperlend: hl }, cfg.juniorVenues?.hlp, fetchFn, nowTs);
+      } catch (err) {
+        juniorHlp = { checked: false, action: "skipped", note: `junior HLP step failed: ${err.message}` };
+        warnings.push(juniorHlp.note);
+      }
       juniorIdle = await rotateJunior({ ...jctx, log, felixRate: morpho.felix.netApy, gasCostUsdPerAction, hyperlend: hl, marginFactor: cfg.economics.marginFactor, dailyCostLeftUsd: dailyCap > 0 ? Math.max(0, dailyCap - spentNow) : void 0 });
       if (juniorIdle.action === "move" && juniorIdle.txHashes?.length && juniorIdle.plan && opts.opsDir) recordSpend(opts.opsDir, { ts: nowTs, what: "junior", costUsd: juniorIdle.plan.costUsd, note: juniorIdle.plan.reason });
     } catch (err) {
@@ -15699,6 +15908,7 @@ async function run(opts, cfg = loadConfig(opts.configPath), deps = {}) {
     juniorAccrue,
     juniorStatus,
     juniorIdle,
+    juniorHlp,
     juniorWeekly: juniorWeeklyResult,
     orphPrice,
     drift,

@@ -9,6 +9,7 @@ import { executePlan, weeklyClose, type ExecContext } from "./exec/send.js";
 import type { TxSigner } from "./exec/signer.js";
 import { accrueSenior, distributeRouter, juniorWeekly, readJuniorStatus, syncSenior, type JuniorCtx } from "./exec/junior.js";
 import { rotateJunior } from "./exec/juniorRotate.js";
+import { stepJuniorHlp } from "./exec/juniorHlp.js";
 import { readSpend, recordSpend, spentSince } from "./exec/spend.js";
 import { sampleOrphPrice } from "./data/orph.js";
 import { checkSeniorDrift } from "./exec/drift.js";
@@ -183,6 +184,7 @@ export async function run(opts: RunOptions, cfg: SeniorConfig = loadConfig(opts.
   // Junior rotation: Felix vs HyperLend by rate net of gas, reserve kept idle. Skipped on a settle tick, where the
   // recall before settle takes precedence (the next hourly tick redeploys).
   let juniorIdle: RunReport["juniorIdle"];
+  let juniorHlp: RunReport["juniorHlp"];
   if (opts.weekly || juniorWeeklyResult?.settleDue) {
     juniorIdle = { checked: false, action: "skipped", note: "settle tick: rotation deferred to the next hour" };
   } else {
@@ -193,6 +195,13 @@ export async function run(opts: RunOptions, cfg: SeniorConfig = loadConfig(opts.
       const hl = hlCfg && hlCfg.junior.toLowerCase() === cfg.junior.toLowerCase() ? hlCfg : undefined;
       const dailyCap = cfg.economics.dailyCostCapUsd ?? 0;
       const spentNow = spentSince(opts.opsDir ? readSpend(opts.opsDir) : [], nowTs - 24 * 3600);
+      // HLP leg first: a "fund" step takes its USDC (from idle or Felix) before the rotation looks at the book.
+      try {
+        juniorHlp = await stepJuniorHlp({ ...jctx, log, felixRate: morpho.felix.netApy, gasCostUsdPerAction, hyperlend: hl }, cfg.juniorVenues?.hlp, fetchFn, nowTs);
+      } catch (err) {
+        juniorHlp = { checked: false, action: "skipped", note: `junior HLP step failed: ${(err as Error).message}` };
+        warnings.push(juniorHlp.note);
+      }
       juniorIdle = await rotateJunior({ ...jctx, log, felixRate: morpho.felix.netApy, gasCostUsdPerAction, hyperlend: hl, marginFactor: cfg.economics.marginFactor, dailyCostLeftUsd: dailyCap > 0 ? Math.max(0, dailyCap - spentNow) : undefined });
       if (juniorIdle.action === "move" && juniorIdle.txHashes?.length && juniorIdle.plan && opts.opsDir) recordSpend(opts.opsDir, { ts: nowTs, what: "junior", costUsd: juniorIdle.plan.costUsd, note: juniorIdle.plan.reason });
     } catch (err) {
@@ -252,6 +261,7 @@ export async function run(opts: RunOptions, cfg: SeniorConfig = loadConfig(opts.
     juniorAccrue,
     juniorStatus,
     juniorIdle,
+    juniorHlp,
     juniorWeekly: juniorWeeklyResult,
     orphPrice,
     drift,

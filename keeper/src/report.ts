@@ -1,3 +1,4 @@
+import type { JuniorHlpResult } from "./exec/juniorHlp.js";
 import type { JuniorRotateResult } from "./exec/juniorRotate.js";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -32,6 +33,7 @@ export interface RunReport {
   juniorAccrue?: SyncResult;
   juniorStatus?: JuniorStatus;
   juniorIdle?: JuniorRotateResult;
+  juniorHlp?: JuniorHlpResult;
   juniorWeekly?: JuniorWeeklyResult;
   orphPrice?: OrphPriceResult;
   drift?: DriftResult;
