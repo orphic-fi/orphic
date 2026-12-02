@@ -171,7 +171,7 @@ export default function Vaults() {
           sub: "takes the first loss · earns senior's 0.5% fee · exit at settle",
           parts: juniorParts.map((p) => ({ ...p, name: p.name.replace(" USDC", "") })),
           rate: junior.apy === null ? "–" : fmtPct(junior.apy),
-          rateLabel: "projected · est.",
+          rateLabel: "projected APY · est.",
           realised: jr.text,
           realisedLabel: `${jr.days} days, since open`,
           tvl: fmtUsd(junior.tvl),

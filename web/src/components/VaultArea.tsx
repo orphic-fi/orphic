@@ -60,7 +60,7 @@ const COPY = {
     name: "Junior",
     chip: "First loss · 7-day exit · capped",
     desc: "First loss. Exit after 7 days' notice, priced at the first weekly settle after the notice ends.",
-    apyLabel: "projected · est.",
+    apyLabel: "projected APY · est.",
     secondary: "Request exit",
   },
 } as const;
