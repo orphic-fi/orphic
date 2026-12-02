@@ -262,11 +262,9 @@ export default function VaultArea({
       return v.seniorSharesPerUsdc !== undefined
         ? (amount * v.seniorSharesPerUsdc) / 10n ** BigInt(USDC_DECIMALS)
         : null;
-    if (v.pricePerShare === undefined || v.pricePerShare === 0n) return null;
-    return (
-      (amount * 10n ** BigInt(SHARE_DECIMALS - USDC_DECIMALS) * 10n ** 18n) /
-      v.pricePerShare
-    );
+    const price = v.entryPrice ?? v.pricePerShare;
+    if (price === undefined || price === 0n) return null;
+    return (amount * 10n ** BigInt(SHARE_DECIMALS - USDC_DECIMALS) * 10n ** 18n) / price;
   })();
 
   // Junior exit schedule.
@@ -456,8 +454,8 @@ export default function VaultArea({
       ? v.seniorSharesPerUsdc !== undefined && v.seniorSharesPerUsdc > 0n
         ? `1 ${SENIOR_SYMBOL} = ${fmtNum(Number((10n ** BigInt(SHARE_DECIMALS) * 10n ** 6n) / v.seniorSharesPerUsdc) / 1e6, 2)} USDC`
         : `1 ${SENIOR_SYMBOL} = 1.00 USDC`
-      : v.pricePerShare !== undefined
-        ? `1 ${JUNIOR_SYMBOL} = ${fmtNum(Number(v.pricePerShare) / 1e18, 4)} USDC`
+      : (v.entryPrice ?? v.pricePerShare) !== undefined
+        ? `1 ${JUNIOR_SYMBOL} = ${fmtNum(Number(v.entryPrice ?? v.pricePerShare) / 1e18, 4)} USDC`
         : `1 ${JUNIOR_SYMBOL} = 1.00 USDC`;
   const balanceText =
     isConnected && LIVE && v.usdcBalance !== undefined
@@ -515,9 +513,9 @@ export default function VaultArea({
           {fmtUsd(v.projection.seniorAssets)} on{" "}
           {fmtUsd(v.projection.juniorAssets)}) gives{" "}
           {fmtPct(v.projection.feeShare)}
-          {v.projection.idleShare < 1
-            ? `, plus ${fmtPct(v.projection.deployedYield)} from junior USDC deployed to Felix`
-            : "; junior USDC is idle until the agent deploys it"}
+          {v.projection.deployedYield > 0
+            ? `, plus ${fmtPct(v.projection.deployedYield)} from junior USDC lent on Felix and HyperLend${v.projection.lendableShare > 0 ? ", counting USDC above the $5 reserve that the agent lends on its next hourly run" : ""}`
+            : "; junior USDC is idle until the agent lends it"}
           . Not yet included: junior's 25% share of protocol fees. Moves with
           every deposit.
         </p>

@@ -30,6 +30,8 @@ export const SHARE_DECIMALS = 18;
 
 /** True when the UI should behave as if contracts exist: deployed, or demo fixtures. */
 export const LIVE = DEPLOYED || DEMO;
+/** Junior USDC the agent keeps idle (keeper/src/exec/juniorDeploy.ts MIN_RESERVE). */
+export const JUNIOR_RESERVE_USD = 5;
 /** Senior management fee, 0.5% a year, paid to junior. */
 export const MGMT_FEE_APY = 0.005;
 
@@ -56,6 +58,7 @@ export interface VaultState {
     /** Share of junior assets in Felix and in HyperLend, read from the venues. */
     felixShare: number;
     hyperlendShare: number;
+    lendableShare: number;
   } | null;
   /** Unix ms of the last successful APY read. */
   apyReadAt: number | undefined;
@@ -84,6 +87,9 @@ export interface VaultState {
    * mine is the connected wallet's shares at the live price. Display only: exits are priced at settle, not here.
    */
   nav: { perShare: bigint; unsettled: bigint; mine: bigint | undefined } | null;
+  /** Junior: the price a deposit mints at, as JuniorVault._toShares does it: the higher of the last settled price
+   *  and live assets over live shares, so new money never buys in below what the vault holds. */
+  entryPrice?: bigint;
   /** Junior open exit request. */
   exit: { shares: bigint; readyAt: number } | null;
   stakeBps: number;
@@ -645,7 +651,13 @@ export function useVault(kind: VaultKind): VaultState {
       const hlA = aUsdc !== undefined ? Number(aUsdc) / 10 ** USDC_DECIMALS : 0;
       const felixShare = Math.min(1, felixA / juniorA);
       const hyperlendShare = Math.min(1 - felixShare, hlA / juniorA);
-      const deployedYield = (felixApy ?? 0) * felixShare + (hyperlend.apy ?? 0) * hyperlendShare;
+      // USDC above junior's 5 USDC reserve is lent out by the agent on its next hourly run, at the better of the two
+      // lending rates, so count it at that rate rather than at zero.
+      const idleA = juniorIdle !== undefined ? Number(juniorIdle) / 10 ** USDC_DECIMALS : 0;
+      const lendable = Math.max(0, Math.min(idleA - JUNIOR_RESERVE_USD, juniorA - felixA - hlA));
+      const lendableShare = Math.max(0, Math.min(1 - felixShare - hyperlendShare, lendable / juniorA));
+      const bestLend = Math.max(felixApy ?? 0, hyperlend.apy ?? 0);
+      const deployedYield = (felixApy ?? 0) * felixShare + (hyperlend.apy ?? 0) * hyperlendShare + bestLend * lendableShare;
       return {
         feeShare,
         deployedYield,
@@ -654,6 +666,7 @@ export function useVault(kind: VaultKind): VaultState {
         idleShare: idle,
         felixShare,
         hyperlendShare,
+        lendableShare,
       };
     })();
     const shares = juniorReads.data?.[2]?.result as bigint | undefined;
@@ -716,14 +729,20 @@ export function useVault(kind: VaultKind): VaultState {
             : undefined,
       };
     })();
+    const entryPrice = (() => {
+      if (!DEPLOYED || totalAssets === undefined || juniorSupply === undefined || pricedExit === undefined || pps === undefined) return undefined;
+      const live = juniorSupply - pricedExit;
+      if (live <= 0n) return 10n ** 18n;
+      const scale = 10n ** BigInt(SHARE_DECIMALS - USDC_DECIMALS);
+      const p = (totalAssets * scale * 10n ** 18n) / live;
+      return p > pps ? p : pps;
+    })();
     return {
       ...common,
       kind,
       nav,
-      // No projection while junior holds only its seed: 0.5% of senior over a few dollars is a silly number.
-      apy: juniorProjection && juniorProjection.juniorAssets >= 25
-        ? juniorProjection.feeShare + juniorProjection.deployedYield
-        : null,
+      entryPrice,
+      apy: juniorProjection ? juniorProjection.feeShare + juniorProjection.deployedYield : null,
       apyDerived: !!juniorProjection,
       projection: juniorProjection,
       apyLoading: false,
