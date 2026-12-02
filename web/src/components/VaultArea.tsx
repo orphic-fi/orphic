@@ -465,7 +465,7 @@ export default function VaultArea({
       : NA;
   const juniorApyLabel =
     kind === "junior"
-      ? "projected · est."
+      ? "projected APY · est."
       : v.apyDerived
         ? "est. APY · venues now, net of fee"
         : "est. APY · Morpho 7d";
