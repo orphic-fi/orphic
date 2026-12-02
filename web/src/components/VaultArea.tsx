@@ -486,7 +486,7 @@ export default function VaultArea({
             className={`${s.apy} ${v.apy === null ? s.apyNa : ""}`}
             aria-live="polite"
           >
-            {v.apy === null ? NA : fmtPct(apyShown)}
+            {v.apy === null ? (v.apyLoading ? "…" : NA) : fmtPct(apyShown)}
           </div>
           <div className={s.sub}>{juniorApyLabel}</div>
         </div>

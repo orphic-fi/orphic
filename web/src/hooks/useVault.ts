@@ -419,6 +419,8 @@ export function useVault(kind: VaultKind): VaultState {
   const refetchWallet = walletReads.refetch;
   const refetchMorpho = morpho.refetch;
   const refetchOrph = orphReads.refetch;
+  const refetchJuniorIdle = juniorIdleRead.refetch;
+  const refetchJuniorVenues = juniorVenueReads.refetch;
   const refetch = useCallback(() => {
     void refetchSenior();
     void refetchSeniorAssets();
@@ -426,6 +428,8 @@ export function useVault(kind: VaultKind): VaultState {
     void refetchWallet();
     void refetchMorpho();
     void refetchOrph();
+    void refetchJuniorIdle();
+    void refetchJuniorVenues();
   }, [
     refetchSenior,
     refetchSeniorAssets,
@@ -433,6 +437,8 @@ export function useVault(kind: VaultKind): VaultState {
     refetchWallet,
     refetchMorpho,
     refetchOrph,
+    refetchJuniorIdle,
+    refetchJuniorVenues,
   ]);
 
   return useMemo<VaultState>(() => {
@@ -632,7 +638,12 @@ export function useVault(kind: VaultKind): VaultState {
         !DEPLOYED ||
         totalAssets === undefined ||
         totalAssets === 0n ||
-        seniorTotalForJunior.data === undefined
+        seniorTotalForJunior.data === undefined ||
+        // Wait for every input: a half-loaded projection flickers (fee share alone, then HyperLend's rate, then Felix's).
+        juniorIdle === undefined ||
+        juniorVenueReads.data === undefined ||
+        felixApy === null ||
+        hyperlend.apy === null
       )
         return null;
       const seniorA = Number(seniorTotalForJunior.data) / 10 ** USDC_DECIMALS;
@@ -745,7 +756,7 @@ export function useVault(kind: VaultKind): VaultState {
       apy: juniorProjection ? juniorProjection.feeShare + juniorProjection.deployedYield : null,
       apyDerived: !!juniorProjection,
       projection: juniorProjection,
-      apyLoading: false,
+      apyLoading: DEPLOYED && !juniorProjection && totalAssets !== 0n,
       apyError: false,
       chainReadAt: juniorReads.dataUpdatedAt || undefined,
       tvl,
