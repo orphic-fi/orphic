@@ -86,7 +86,7 @@ export default function Layout() {
             <nav className={s.nav} aria-label="Primary">
               <NavLink to="/vaults">Vaults</NavLink>
               <NavLink to="/portfolio">Portfolio</NavLink>
-              <NavLink to="/builder">Builder</NavLink>
+              {/* Builder hidden for now (1 Dec): page and route code kept, /builder redirects to /vaults. */}
               <NavLink to="/docs">Docs</NavLink>
             </nav>
           </div>

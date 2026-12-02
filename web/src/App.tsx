@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import AgentPage from './pages/AgentPage'
 import CircuitAgentPage from './pages/CircuitAgentPage'
@@ -15,7 +15,6 @@ import LaunchAgent from './pages/LaunchAgent'
 import Ops from './pages/Ops'
 import Portfolio from './pages/Portfolio'
 import Vaults from './pages/Vaults'
-import Builder from './pages/Builder'
 
 export default function App() {
   return (
@@ -24,7 +23,7 @@ export default function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/vaults" element={<Vaults />} />
-          <Route path="/builder" element={<Builder />} />
+          <Route path="/builder" element={<Navigate to="/vaults" replace />} />
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/how-it-works" element={<HowItWorks />} />
           <Route path="/agents" element={<Agents />} />
