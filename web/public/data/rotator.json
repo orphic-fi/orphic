@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-02T08:50:28.087Z",
+  "runAt": "2026-12-02T10:17:53.183Z",
   "mode": "live",
-  "vaultUsd": 316.958961,
-  "bookApy": 0.11523529635506359,
+  "vaultUsd": 316.964206,
+  "bookApy": 0.07947760360224868,
   "decision": {
     "move": false,
-    "reason": "no deltas above the dust threshold",
-    "actions": 0,
-    "movedAmount": 0
+    "reason": "projected weekly gain $-0.00 is not positive",
+    "actions": 1,
+    "movedAmount": 1.720036
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 76.01 USDC (10.69%), HyperLend 0.00 USDC (5.87%), idle 5.00 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 76.01 USDC (7.25%), HyperLend 0.00 USDC (5.88%), idle 5.00 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 5,
-    "felixUsdc": 76.00719,
+    "felixUsdc": 76.00836,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 4.5h ago"
+    "note": "senior accrued 6.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.49733248273741026,
-      "rate": 0.12031540541607592
+      "share": 0.4973328471038777,
+      "rate": 0.08307465479881095
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.1016416096846052,
-      "rate": 0.12031796135180026
+      "share": 0.10164167874526502,
+      "rate": 0.08299287281517476
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.20362713771010876,
-      "rate": 0.12030736551280054
+      "share": 0.2036272669854715,
+      "rate": 0.08298889311348823
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.02741728131800634,
-      "rate": 0.01846092779031174
+      "share": 0.027416912810653452,
+      "rate": 0.01841009416411475
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16998149485983458,
-      "rate": 0.10686594374114966
+      "share": 0.16998129750966265,
+      "rate": 0.07249482637979396
     }
   ]
 }
