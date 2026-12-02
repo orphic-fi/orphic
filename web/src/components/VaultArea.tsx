@@ -457,11 +457,11 @@ export default function VaultArea({
         ? `1 ${SENIOR_SYMBOL} = ${fmtNum(Number((10n ** BigInt(SHARE_DECIMALS) * 10n ** 6n) / v.seniorSharesPerUsdc) / 1e6, 2)} USDC`
         : `1 ${SENIOR_SYMBOL} = 1.00 USDC`
       : v.pricePerShare !== undefined
-        ? `1 ${JUNIOR_SYMBOL} = ${fmtNum(Number(v.pricePerShare) / 1e18, 2)} USDC`
+        ? `1 ${JUNIOR_SYMBOL} = ${fmtNum(Number(v.pricePerShare) / 1e18, 4)} USDC`
         : `1 ${JUNIOR_SYMBOL} = 1.00 USDC`;
   const balanceText =
     isConnected && LIVE && v.usdcBalance !== undefined
-      ? fmtUnits(v.usdcBalance, USDC_DECIMALS)
+      ? fmtNum(Math.floor(Number(v.usdcBalance) / 10 ** (USDC_DECIMALS - 2)) / 100, 2) // round down: never show more than the wallet holds
       : NA;
   const juniorApyLabel =
     kind === "junior"
