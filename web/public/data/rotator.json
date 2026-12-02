@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-02T14:05:57.612Z",
+  "runAt": "2026-12-02T15:17:20.529Z",
   "mode": "live",
-  "vaultUsd": 316.979314,
-  "bookApy": 0.11516375072155333,
+  "vaultUsd": 316.984102,
+  "bookApy": 0.11776277762354906,
   "decision": {
     "move": false,
-    "reason": "no deltas above the dust threshold",
-    "actions": 0,
-    "movedAmount": 0
+    "reason": "projected weekly gain $-0.00 is not positive",
+    "actions": 2,
+    "movedAmount": 3.02304
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 76.01 USDC (10.68%), HyperLend 0.00 USDC (6.54%), idle 5.00 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 76.01 USDC (9.80%), HyperLend 0.00 USDC (8.36%), idle 5.00 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 5,
-    "felixUsdc": 76.011741,
+    "felixUsdc": 76.012816,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 9.8h ago"
+    "note": "senior accrued 11.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.497333860720009,
-      "rate": 0.12030266433447408
+      "share": 0.49733414390605624,
+      "rate": 0.12282261155029041
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.10164189767916527,
-      "rate": 0.12028828715021794
+      "share": 0.1016419839251118,
+      "rate": 0.13526933752570372
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.20362769161649458,
-      "rate": 0.12029617863798311
+      "share": 0.20362783052129219,
+      "rate": 0.12644964730821015
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.027415798495923304,
-      "rate": 0.01667445838639866
+      "share": 0.02741545378827863,
+      "rate": 0.01927588538227836
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16998075464318788,
-      "rate": 0.10680065351681206
+      "share": 0.16998059416872585,
+      "rate": 0.09796842404564121
     }
   ]
 }
