@@ -921,3 +921,4 @@ Recording position marks ran past its database time limit (requestId=d5fbe0c6-37
 2026-12-02T02:22:09Z error | The local engine could not migrate its database
 2026-12-02T02:37:48Z error | Run failed:
 Reading the session allocation ran past its database time limit (requestId=ab97d64d-5a37-4348-853e-896011e0248d)
+2026-12-02T02:53:09Z success | In range (-5.0479% to 16.2058%), worth $31.051021183608288607; holding.
