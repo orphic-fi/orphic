@@ -1003,3 +1003,4 @@ Reading the session allocation ran past its database time limit (requestId=ab97d
 2026-12-02T22:38:02Z success | In range (-3.2751% to 18.3755%), worth $34.352057986286938709; holding.
 2026-12-02T22:53:19Z success | In range (-3.246% to 18.4111%), worth $34.3290001756540681; holding.
 2026-12-02T23:08:43Z success | In range (-3.1686% to 18.5058%), worth $34.479726572552821893; holding.
+2026-12-02T23:24:02Z success | Price is within 2% of the range edge but it was opened 135 min ago; recentring no sooner than 6h after opening.
