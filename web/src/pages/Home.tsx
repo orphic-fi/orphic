@@ -111,7 +111,7 @@ export default function Home() {
                 <span className={s.k}>Junior · ojUSDC</span>
               </div>
               <p className={s.p}>
-                Earns on its own capital, collects the fee Steady pays, and is the first to feel a loss. Seven days' notice to exit. Part of your position is staked in $ORPH. Capped at {fmtUsd(junior.cap)} while unaudited.
+                Earns on its own capital, collects the fee Steady pays, and is the first to feel a loss. Exits take 7 to 14 days: seven days' notice, then the next weekly settle. Part of your position is staked in $ORPH. Capped at {fmtUsd(junior.cap)} while unaudited.
               </p>
               <Link to="/vaults" className={s.cta}>
                 Deposit to Boosted
