@@ -1,55 +1,55 @@
 {
-  "runAt": "2026-12-02T03:17:19.611Z",
+  "runAt": "2026-12-02T04:17:21.263Z",
   "mode": "live",
-  "vaultUsd": 316.930039,
-  "bookApy": 0.102968837150367,
+  "vaultUsd": 316.93376,
+  "bookApy": 0.21153465383377093,
   "decision": {
-    "move": false,
-    "reason": "no deltas above the dust threshold",
-    "actions": 0,
-    "movedAmount": 0
+    "move": true,
+    "reason": "projected weekly gain $0.02 exceeds 1x cost $0.01 = $0.01",
+    "actions": 3,
+    "movedAmount": 2.438511
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 76.00 USDC (9.66%), HyperLend 0.00 USDC (4.50%), idle 5.00 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 76.00 USDC (9.56%), HyperLend 0.00 USDC (4.09%), idle 5.00 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 5,
-    "felixUsdc": 76.000731,
+    "felixUsdc": 76.001571,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 4.0h ago"
+    "note": "no fee shares pending"
   },
   "juniorSync": {
-    "called": false,
-    "note": "senior supply unchanged; syncSenior not needed"
+    "called": true,
+    "note": "syncSenior sent"
   },
   "alerts": [],
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.49095536191821815,
-      "rate": 0.10790054131938738
+      "share": 0.49095564953383325,
+      "rate": 0.24799257948432352
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.10164125212504706,
-      "rate": 0.10788825091307674
+      "share": 0.10164129248963569,
+      "rate": 0.22081381702529035
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.2023072543148868,
-      "rate": 0.10789403333220418
+      "share": 0.20230738435690787,
+      "rate": 0.24867424133839466
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.03511357912021713,
-      "rate": 0.022401424953263253
+      "share": 0.03511325521143598,
+      "rate": 0.022381808028006763
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16998255883217178,
-      "rate": 0.09656432511794502
+      "share": 0.16998242471865413,
+      "rate": 0.09555670651744327
     }
   ]
 }
