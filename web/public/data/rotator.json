@@ -1,55 +1,55 @@
 {
-  "runAt": "2026-12-02T04:17:21.263Z",
+  "runAt": "2026-12-02T05:17:29.986Z",
   "mode": "live",
-  "vaultUsd": 316.93376,
-  "bookApy": 0.21153465383377093,
+  "vaultUsd": 316.941237,
+  "bookApy": 0.21143502442965548,
   "decision": {
-    "move": true,
-    "reason": "projected weekly gain $0.02 exceeds 1x cost $0.01 = $0.01",
-    "actions": 3,
-    "movedAmount": 2.438511
+    "move": false,
+    "reason": "no deltas above the dust threshold",
+    "actions": 0,
+    "movedAmount": 0
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 76.00 USDC (9.56%), HyperLend 0.00 USDC (4.09%), idle 5.00 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 76.00 USDC (19.58%), HyperLend 0.00 USDC (5.03%), idle 5.00 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 5,
-    "felixUsdc": 76.001571,
+    "felixUsdc": 76.003232,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "no fee shares pending"
+    "note": "senior accrued 1.0h ago"
   },
   "juniorSync": {
-    "called": true,
-    "note": "syncSenior sent"
+    "called": false,
+    "note": "senior supply unchanged; syncSenior not needed"
   },
   "alerts": [],
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.49095564953383325,
-      "rate": 0.24799257948432352
+      "share": 0.4973312134829587,
+      "rate": 0.22122024088534548
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.10164129248963569,
-      "rate": 0.22081381702529035
+      "share": 0.1016413777674503,
+      "rate": 0.22118499831012722
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.20230738435690787,
-      "rate": 0.24867424133839466
+      "share": 0.20362665840166452,
+      "rate": 0.22119639963078594
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.03511325521143598,
-      "rate": 0.022381808028006763
+      "share": 0.027418606307768024,
+      "rate": 0.02234389971894124
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16998242471865413,
-      "rate": 0.09555670651744327
+      "share": 0.16998214404015846,
+      "rate": 0.19578305418061628
     }
   ]
 }
