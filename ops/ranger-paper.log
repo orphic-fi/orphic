@@ -1060,3 +1060,4 @@ Reading the session allocation ran past its database time limit (requestId=91c6a
 2026-12-03T12:20:01Z success | Price is within 2% of the range edge but it was opened 181 min ago; recentring no sooner than 6h after opening.
 2026-12-03T12:35:23Z success | Price is within 2% of the range edge but it was opened 197 min ago; recentring no sooner than 6h after opening.
 2026-12-03T12:50:47Z success | Price left the range but it was opened 212 min ago; recentring no sooner than 6h after opening.
+2026-12-03T13:03:22Z success | Price is within 2% of the range edge but it was opened 225 min ago; recentring no sooner than 6h after opening.
