@@ -1023,3 +1023,4 @@ Reading the session allocation ran past its database time limit (requestId=91c6a
 2026-12-03T03:02:48Z success | Price is within 2% of the range edge but it was opened 354 min ago; recentring no sooner than 6h after opening.
 2026-12-03T03:18:14Z success | Price is within 2% of the range edge: closing it to recentre on the current price. ; Withdrew liquidity from Uniswap [ethereum:99901] ; Balancing: selling $20.29934774987051633715 of HYPE for USDC. ; Swapped 0xeeee…eeee → 0xb47c…0b65 [ethereum:99901] ; Opening a range 10% either side of 63.85 USDC per HYPE with 0.329276657984191308 HYPE and 20.9919 USDC. ; Supplied liquidity to Uniswap [ethereum:99901]
 2026-12-03T03:33:38Z success | In range (-6.6577% to 14.1215%), worth $0.274714835512572814; holding.
+2026-12-03T03:48:59Z success | In range (-7.688% to 12.8619%), worth $0.252012928020215447; holding.
