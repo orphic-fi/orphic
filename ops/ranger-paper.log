@@ -1007,3 +1007,4 @@ Reading the session allocation ran past its database time limit (requestId=ab97d
 2026-12-02T23:39:21Z success | Price is within 2% of the range edge but it was opened 151 min ago; recentring no sooner than 6h after opening.
 2026-12-02T23:54:38Z error | Run failed:
 Recording position marks ran past its database time limit (requestId=486cd09f-472e-485a-9891-35c06b355110)
+2026-12-03T00:09:57Z success | Price is within 2% of the range edge but it was opened 181 min ago; recentring no sooner than 6h after opening.
