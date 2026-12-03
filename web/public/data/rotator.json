@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-03T10:17:43.993Z",
+  "runAt": "2026-12-03T11:18:23.715Z",
   "mode": "live",
-  "vaultUsd": 317.076382,
-  "bookApy": 0.09658567216987697,
+  "vaultUsd": 317.079547,
+  "bookApy": 0.09664916522868582,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $-0.00 is not positive",
     "actions": 3,
-    "movedAmount": 9.483919
+    "movedAmount": 11.136465
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 76.03 USDC (9.14%), HyperLend 0.00 USDC (3.87%), idle 5.00 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 76.03 USDC (8.95%), HyperLend 0.00 USDC (3.87%), idle 5.00 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 5,
-    "felixUsdc": 76.033413,
+    "felixUsdc": 76.034123,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 9.0h ago"
+    "note": "senior accrued 10.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.5158413091770423,
-      "rate": 0.10180714752852751
+      "share": 0.51584157523727,
+      "rate": 0.1009225374448125
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.11378002288420207,
-      "rate": 0.10192556304348648
+      "share": 0.11378008244726047,
+      "rate": 0.10080800789202403
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.17175650439962442,
-      "rate": 0.09543133851311365
+      "share": 0.17175650878547521,
+      "rate": 0.10090529561715932
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.02740859771763133,
-      "rate": 0.019854958983229604
+      "share": 0.027408390362056372,
+      "rate": 0.021154204958482498
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16997716972814456,
-      "rate": 0.09140696564012916
+      "share": 0.16997705941594524,
+      "rate": 0.089472291959273
     },
     {
       "label": "Idle USDC",
-      "share": 0.0012363960933551965,
+      "share": 0.001236383751992682,
       "rate": 0
     }
   ]
