@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-02T23:17:48.191Z",
+  "runAt": "2026-12-03T00:18:20.697Z",
   "mode": "live",
-  "vaultUsd": 317.026755,
-  "bookApy": 0.1264434476774893,
+  "vaultUsd": 317.032252,
+  "bookApy": 0.13720985911668251,
   "decision": {
     "move": false,
-    "reason": "no deltas above the dust threshold",
-    "actions": 0,
-    "movedAmount": 0
+    "reason": "projected weekly gain $0.00 below 1x cost $0.01 = $0.01",
+    "actions": 3,
+    "movedAmount": 6.621152
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 76.02 USDC (11.78%), HyperLend 0.00 USDC (6.19%), idle 5.00 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 76.02 USDC (13.06%), HyperLend 0.00 USDC (4.32%), idle 5.00 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 5,
-    "felixUsdc": 76.022354,
+    "felixUsdc": 76.023566,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 19.0h ago"
+    "note": "senior accrued 20.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.4973370717559785,
-      "rate": 0.13183996681962787
+      "share": 0.4973377125050356,
+      "rate": 0.1531895485507054
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.1016425790309086,
-      "rate": 0.1318372622037357
+      "share": 0.10164268082100365,
+      "rate": 0.1531903036750417
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.20362901232105793,
-      "rate": 0.13183384872093104
+      "share": 0.2036289165936341,
+      "rate": 0.11174950063189958
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.027412288909180554,
-      "rate": 0.022079411663685076
+      "share": 0.027411879848741695,
+      "rate": 0.01788947353026178
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16997904798287453,
-      "rate": 0.1178017050740817
+      "share": 0.16997881023158487,
+      "rate": 0.13064235740151262
     }
   ]
 }
