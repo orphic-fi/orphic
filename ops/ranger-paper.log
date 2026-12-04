@@ -1105,3 +1105,5 @@ Reading the session allocation ran past its database time limit (requestId=91c6a
 2026-12-03T23:34:30Z success | In range (-11.3518% to 8.3825%), worth $16.187920905830332684; holding.
 2026-12-03T23:49:52Z error | Run failed:
 Recording position marks ran past its database time limit (requestId=a406b653-361e-457f-927a-99482bdbe396)
+2026-12-04T00:05:13Z error | Run failed:
+Recording position marks ran past its database time limit (requestId=89e581de-bd59-4912-aa46-76dd7e6138f8)
