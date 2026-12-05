@@ -1208,3 +1208,4 @@ Circuit failed internally (INTERNAL_ERROR) (requestId=881b083d-fbd0-4fbd-a593-3b
 Recording position marks ran past its database time limit (requestId=887b70f2-6139-476f-a17e-9f9219d540b5)
 2026-12-05T00:09:47Z error | Run failed:
 Recording position marks ran past its database time limit (requestId=3c54ed9d-7737-4cf6-b0a9-49e0890d8dfa)
+2026-12-05T00:25:07Z success | In range (-5.8516% to 15.1072%), worth $27.068380270845113137; holding.
