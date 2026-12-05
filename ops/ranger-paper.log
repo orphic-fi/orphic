@@ -1292,3 +1292,4 @@ operation store ran past its database time limit (at index.ts:57)
 2026-12-05T20:37:06Z success | In range (-11.8116% to 7.9283%), worth $13.564552182191365413; holding.
 2026-12-05T20:51:50Z error | Run failed:
 Reading the session allocation ran past its database time limit (requestId=9c13e683-d7d6-48b8-8e08-1a082f1b02a2)
+2026-12-05T21:07:18Z error | The local engine could not migrate its database
