@@ -1295,3 +1295,4 @@ Reading the session allocation ran past its database time limit (requestId=9c13e
 2026-12-05T21:07:18Z error | The local engine could not migrate its database
 2026-12-05T21:22:53Z error | Run failed:
 Reading the session allocation ran past its database time limit (requestId=e1c043c1-83b5-4871-aab9-c6e3e86376b5)
+2026-12-05T21:38:17Z success | In range (-12.9766% to 6.5024%), worth $11.293169193512238474; holding.
