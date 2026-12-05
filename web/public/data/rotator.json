@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-05T13:17:06.071Z",
+  "runAt": "2026-12-05T14:17:09.703Z",
   "mode": "live",
-  "vaultUsd": 317.20783,
-  "bookApy": 0.08196983182751483,
+  "vaultUsd": 317.210725,
+  "bookApy": 0.08592918804422073,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $-0.00 is not positive",
     "actions": 3,
-    "movedAmount": 33.858958
+    "movedAmount": 35.109573
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "hold: moving 15.21 USDC to hyperlend (9.15% vs 7.70%) earns 0.004/week, below 1x cost 0.059",
+    "note": "hold: moving 15.21 USDC to hyperlend (9.12% vs 8.01%) earns 0.003/week, below 1x cost 0.172",
     "idleUsdc": 5,
-    "felixUsdc": 76.062082,
+    "felixUsdc": 76.062727,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 21.0h ago"
+    "note": "senior accrued 22.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.6026927803137773,
-      "rate": 0.0861409556603126
+      "share": 0.6026930016316441,
+      "rate": 0.08952780384544101
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.06629631115978442,
-      "rate": 0.08145699186456111
+      "share": 0.06629633660715602,
+      "rate": 0.08957905215689665
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.13288682691092463,
-      "rate": 0.0835910428031214
+      "share": 0.1328868908830242,
+      "rate": 0.08957538478291438
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.02740037974472446,
-      "rate": 0.016677420809073615
+      "share": 0.02740018642181786,
+      "rate": 0.01849804452892024
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.1699707980096204,
-      "rate": 0.07700078917419796
+      "share": 0.16997068746650984,
+      "rate": 0.0801455837559036
     },
     {
       "label": "Idle USDC",
-      "share": 0.0007529038611688747,
+      "share": 0.0007528969898479946,
       "rate": 0
     }
   ]
