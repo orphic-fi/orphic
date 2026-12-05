@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-05T12:17:41.943Z",
+  "runAt": "2026-12-05T13:17:06.071Z",
   "mode": "live",
-  "vaultUsd": 317.204954,
-  "bookApy": 0.08429336844179204,
+  "vaultUsd": 317.20783,
+  "bookApy": 0.08196983182751483,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $-0.00 is not positive",
     "actions": 3,
-    "movedAmount": 35.02699
+    "movedAmount": 33.858958
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "hold: moving 15.21 USDC to hyperlend (9.78% vs 7.84%) earns 0.006/week, below 1x cost 0.006",
+    "note": "hold: moving 15.21 USDC to hyperlend (9.15% vs 7.70%) earns 0.004/week, below 1x cost 0.059",
     "idleUsdc": 5,
-    "felixUsdc": 76.061443,
+    "felixUsdc": 76.062082,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 20.0h ago"
+    "note": "senior accrued 21.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.6026925323492899,
-      "rate": 0.08792769156467986
+      "share": 0.6026927803137773,
+      "rate": 0.0861409556603126
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.06629629119852902,
-      "rate": 0.087942535989459
+      "share": 0.06629631115978442,
+      "rate": 0.08145699186456111
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.13288678650334068,
-      "rate": 0.08795365787001634
+      "share": 0.13288682691092463,
+      "rate": 0.0835910428031214
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.0274005745824512,
-      "rate": 0.01690148400261631
+      "share": 0.02740037974472446,
+      "rate": 0.016677420809073615
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16997090783140795,
-      "rate": 0.07835900987853599
+      "share": 0.1699707980096204,
+      "rate": 0.07700078917419796
     },
     {
       "label": "Idle USDC",
-      "share": 0.0007529106875171944,
+      "share": 0.0007529038611688747,
       "rate": 0
     }
   ]
