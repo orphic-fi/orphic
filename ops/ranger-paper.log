@@ -1216,3 +1216,4 @@ Recording position marks ran past its database time limit (requestId=3c54ed9d-77
 2026-12-05T01:39:07Z success | In range (-3.0233% to 18.5651%), worth $32.160535118739111247; holding.
 2026-12-05T01:54:38Z success | Price is within 2% of the range edge: closing it to recentre on the current price. ; Withdrew liquidity from Uniswap [ethereum:99901] ; Balancing: selling $16.32724125197728794147 of HYPE for USDC. ; Swapped 0xeeee…eeee → 0xb47c…0b65 [ethereum:99901] ; Opening a range 10% either side of 58.71 USDC per HYPE with 0.320228751221181758 HYPE and 18.625358 USDC. ; Supplied liquidity to Uniswap [ethereum:99901]
 2026-12-05T02:10:03Z success | In range (-6.3773% to 14.4644%), worth $1.642769980919212969; holding.
+2026-12-05T02:25:25Z success | In range (-5.1333% to 15.9853%), worth $1.787638063435793929; holding.
