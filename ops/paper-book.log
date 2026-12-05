@@ -1012,3 +1012,4 @@ Double check you have provided the correct parameters.; px30_10: Invalid paramet
 Double check you have provided the correct parameters.; px05_20h: Invalid parameters were provided to the RPC method.
 Double check you have provided the correct parameters.
 2026-12-05T04:10:19Z | paper book failed
+2026-12-05T04:25:39Z | 13.48d | Nest ±10%=42.82/f1.9554/h44.96 | Nest ±20%=42.72/f1.2632/h44.80 | Project X 0.05% ±10%=42.65/f3.6318/h44.84 | Project X 0.05% ±20%=43.34/f1.8579/h44.84 | Project X 0.3% ±10%=42.68/f4.6826/h44.86 | Project X 0.05% ±20% + $HYPE short on Hypercore=44.59/f1.5281/h45.00 | Project X 0.3% ±10% + $HYPE short on Hypercore=44.51/f3.7631/h45.00 | HLP (Hypercore vault)=44.98/f-0.0203/h45.00 | Felix USDC=45.09/f0.0902/h45.00 | HyperLend USDC=45.07/f0.0717/h45.00 | Lending rotation=45.09/f0.0889/h45.00
