@@ -1366,3 +1366,4 @@ operation store ran past its database time limit (at index.ts:57)
 2026-12-06T14:25:10Z success | Price left the range but it was opened 92 min ago; recentring no sooner than 6h after opening.
 2026-12-06T14:40:33Z success | Price left the range but it was opened 107 min ago; recentring no sooner than 6h after opening.
 2026-12-06T14:55:56Z success | Price left the range but it was opened 122 min ago; recentring no sooner than 6h after opening.
+2026-12-06T15:10:31Z success | Price left the range but it was opened 137 min ago; recentring no sooner than 6h after opening.
