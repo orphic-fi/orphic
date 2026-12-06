@@ -98,6 +98,33 @@ async function fgInside(block, lower, upper) {
   return [f[0], f[1]];
 }
 
+// Fee growth earned by a paper range. Its ticks are usually not initialised in the real pool, so the pool's
+// "inside" value equals global growth while the price is in range and drops to 0 once it leaves: a plain
+// close-minus-open then wraps to ~2^256. So growth is accrued sample by sample, only while the price is in
+// range, and frozen while it is out (the interval in which it re-enters is skipped: conservative).
+const HALF = 2n ** 255n;
+const d = (a, b) => { const x = sub(a, b); return x >= HALF ? 0n : x; };
+state.acc ??= {};
+async function growth(key, i, closed, inNow, fo, fc, lower, upper) {
+  let a = state.acc[key];
+  if (a?.closed) return [BigInt(a.g[0]), BigInt(a.g[1])];
+  if (!a) {
+    if (inNow) a = { g: [d(fc[0], fo[0]), d(fc[1], fo[1])], prev: fc };
+    else { // bootstrap from the last mark taken while this range was in range
+      const hit = existsSync(OUT) && readFileSync(OUT, "utf8").split("\n").reverse()
+        .map((l) => l.match(new RegExp(`\\| block (\\d+) \\| .*tick ${lower}\\.\\.${upper} \\| in range \\|`))).find(Boolean);
+      const fb = hit ? await fgInside(Number(hit[1]), lower, upper) : fo;
+      a = { g: [d(fb[0], fo[0]), d(fb[1], fo[1])], prev: null };
+    }
+  } else {
+    const g = [BigInt(a.g[0]), BigInt(a.g[1])];
+    if (inNow && a.prev) { g[0] += d(fc[0], BigInt(a.prev[0])); g[1] += d(fc[1], BigInt(a.prev[1])); }
+    a = { g, prev: inNow ? fc : null };
+  }
+  state.acc[key] = { g: a.g.map(String), prev: a.prev ? a.prev.map(String) : null, closed };
+  return a.g.map(BigInt);
+}
+
 async function main() {
   const latest = await c.getBlock();
   const latestNum = latest.number, latestTs = Number(latest.timestamp), now = latestTs;
@@ -124,13 +151,15 @@ async function main() {
     const pOpen = toFloatPrice(so.sqrt * Q96), pClose = toFloatPrice(sc.sqrt * Q96);
     const valueOpen = o.hype * pOpen + o.usdc; // what went in, at the pool's price then
     const a = amounts(L, sc.sqrt, sqrtA, sqrtB);
-    const fee0 = (Number(sub(fc[0], fo[0]) * BigInt(Math.round(L)) / Q128)) / 10 ** DEC0;
-    const fee1 = (Number(sub(fc[1], fo[1]) * BigInt(Math.round(L)) / Q128)) / 10 ** DEC1;
+    const inNow = sc.tick >= lower && sc.tick < upper;
+    const g = await growth(String(openBlock), i, i + 1 < opens.length, inNow, fo, fc, lower, upper);
+    const fee0 = (Number(g[0] * BigInt(Math.round(L)) / Q128)) / 10 ** DEC0;
+    const fee1 = (Number(g[1] * BigInt(Math.round(L)) / Q128)) / 10 ** DEC1;
     const feesUsd = fee0 * pClose + fee1;
     const lpUsd = a.hype * pClose + a.usdc + left.hype * pClose + left.usdc;
     const holdUsd = o.hype * pClose + o.usdc; // same tokens, just held
     segs.push({ i, openBlock, closeBlock, lower, upper, pOpen, pClose, L, left, valueOpen, lpUsd, feesUsd, holdUsd, totalUsd: lpUsd + feesUsd,
-      inRange: sc.tick >= lower && sc.tick < upper, open: o, lpFee: sc.lpFee });
+      inRange: inNow, open: o, lpFee: sc.lpFee });
   }
 
   // Chain the ranges: each is a fresh position from its own amounts; equity compounds their returns.
