@@ -1383,3 +1383,4 @@ operation store ran past its database time limit (at index.ts:57)
 2026-12-06T18:44:58Z success | Price left the range but it was opened 351 min ago; recentring no sooner than 6h after opening.
 2026-12-06T19:00:32Z success | Price left the range: closing it to recentre on the current price. ; Withdrew liquidity from Uniswap [ethereum:99901] ; Balancing: buying $1.187097027962845183261 of HYPE with USDC. ; Swapped 0xb47c…0b65 → 0xeeee…eeee [ethereum:99901] ; Opening a range 10% either side of 62.4595 USDC per HYPE with 0.048471929721499465 HYPE and 3.032969 USDC. ; Supplied liquidity to Uniswap [ethereum:99901]
 2026-12-06T19:14:35Z success | In range (-9.0714% to 11.2818%), worth $18.055567995170384787; holding.
+2026-12-06T19:29:58Z success | In range (-9.5159% to 10.7378%), worth $17.296657581885110596; holding.
