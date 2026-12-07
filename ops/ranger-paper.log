@@ -1402,3 +1402,5 @@ operation store ran past its database time limit (at index.ts:57)
 2026-12-06T23:33:59Z success | In range (-9.3528% to 10.9373%), worth $17.552051871767134894; holding.
 2026-12-06T23:49:23Z error | Run failed:
 Recording position marks ran past its database time limit (requestId=81deb388-fe85-44ee-858d-4c050f90d5fe)
+2026-12-07T00:04:46Z error | Run failed:
+Recording position marks ran past its database time limit (requestId=13c5cc19-4c67-4976-933d-d82b6609d991)
