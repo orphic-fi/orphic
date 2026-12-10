@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-10T09:26:05.285Z",
+  "runAt": "2026-12-10T09:57:10.234Z",
   "mode": "live",
-  "vaultUsd": 317.445955,
-  "bookApy": 0.056519184336334835,
+  "vaultUsd": 317.446985,
+  "bookApy": 0.05645398297903192,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $-0.00 is not positive",
     "actions": 4,
-    "movedAmount": 38.945073
+    "movedAmount": 38.771887
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 60.89 USDC (5.11%), HyperLend 0.00 USDC (3.95%), idle 20.21 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 60.89 USDC (5.12%), HyperLend 0.00 USDC (3.95%), idle 20.21 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 20.213075,
-    "felixUsdc": 60.890203,
+    "felixUsdc": 60.890383,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 11.8h ago"
+    "note": "senior accrued 12.3h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.602707153726372,
+      "share": 0.6027072016450243,
       "rate": 0.057789407139160774
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.06629660472441679,
-      "rate": 0.05723935713030191
+      "share": 0.0662966069751773,
+      "rate": 0.05721716829405695
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.1328872311508899,
-      "rate": 0.05731042604095402
+      "share": 0.13288723784854972,
+      "rate": 0.05678052051325128
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.027397951881289524,
+      "share": 0.027397954338737852,
       "rate": 0.05789480369853526
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16995871942989477,
-      "rate": 0.051143579806892006
+      "share": 0.1699586688467052,
+      "rate": 0.051182921913175236
     },
     {
       "label": "Idle USDC",
-      "share": 0.0007523390871368954,
+      "share": 0.0007523366460702092,
       "rate": 0
     }
   ]
