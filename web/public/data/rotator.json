@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-13T15:16:52.509Z",
+  "runAt": "2026-12-13T16:17:03.656Z",
   "mode": "live",
-  "vaultUsd": 317.590313,
-  "bookApy": 0.04750275230106036,
+  "vaultUsd": 317.592006,
+  "bookApy": 0.04746685346405558,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $0.00 below 1x cost $0.02 = $0.02",
     "actions": 4,
-    "movedAmount": 40.52986
+    "movedAmount": 40.487877
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "hold: moving 0.00 USDC to hyperlend (6.62% vs 4.35%) earns 0.000/week, below 1x cost 0.004",
+    "note": "hold: moving 0.00 USDC to hyperlend (6.18% vs 4.35%) earns 0.000/week, below 1x cost 0.005",
     "idleUsdc": 20.224503,
-    "felixUsdc": 60.903636,
+    "felixUsdc": 60.903934,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 15.0h ago"
+    "note": "senior accrued 16.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.6027155274096789,
-      "rate": 0.047822755870441935
+      "share": 0.6027155481992831,
+      "rate": 0.047796214691985243
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.06629693078831407,
-      "rate": 0.04935320161831143
+      "share": 0.0662969457738807,
+      "rate": 0.04922681600831631
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.13288530938284632,
-      "rate": 0.04960193442995761
+      "share": 0.1328853409490414,
+      "rate": 0.049746940175081036
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.027398556076236494,
-      "rate": 0.05179726476598182
+      "share": 0.027398567456386164,
+      "rate": 0.05082174161833759
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.1699516792251784,
-      "rate": 0.04352254917559479
+      "share": 0.16995160451236294,
+      "rate": 0.04349863110439122
     },
     {
       "label": "Idle USDC",
-      "share": 0.0007519971177458427,
+      "share": 0.0007519931090456981,
       "rate": 0
     }
   ]
