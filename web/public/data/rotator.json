@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-13T12:17:06.170Z",
+  "runAt": "2026-12-13T13:17:11.929Z",
   "mode": "live",
-  "vaultUsd": 317.585274,
-  "bookApy": 0.047413957005101724,
+  "vaultUsd": 317.586957,
+  "bookApy": 0.047459581399247754,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $0.00 below 1x cost $0.02 = $0.02",
     "actions": 4,
-    "movedAmount": 40.210347
+    "movedAmount": 40.405132
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "hold: moving 0.00 USDC to hyperlend (7.17% vs 4.32%) earns 0.000/week, below 1x cost 0.004",
+    "note": "hold: moving 0.00 USDC to hyperlend (6.61% vs 4.32%) earns 0.000/week, below 1x cost 0.004",
     "idleUsdc": 20.224503,
-    "felixUsdc": 60.90275,
+    "felixUsdc": 60.903045,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 12.0h ago"
+    "note": "senior accrued 13.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.60271545210248,
-      "rate": 0.04791526219471894
+      "share": 0.6027154824245506,
+      "rate": 0.04788870608248301
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.0662968932243376,
-      "rate": 0.048717523721489395
+      "share": 0.0662969040003743,
+      "rate": 0.049398065583481955
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.13288521998661687,
-      "rate": 0.04951003035615777
+      "share": 0.1328852494405178,
+      "rate": 0.04963334570998608
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.027398524781725237,
-      "rate": 0.05067801678109259
+      "share": 0.02739853387618812,
+      "rate": 0.050721833475421634
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.1699519008554534,
-      "rate": 0.04317229409889307
+      "share": 0.16995182519413102,
+      "rate": 0.04316596536640117
     },
     {
       "label": "Idle USDC",
-      "share": 0.0007520090493868428,
+      "share": 0.0007520050642382018,
       "rate": 0
     }
   ]
