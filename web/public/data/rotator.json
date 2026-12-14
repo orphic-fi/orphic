@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-14T07:16:57.687Z",
+  "runAt": "2026-12-14T07:42:58.928Z",
   "mode": "live",
-  "vaultUsd": 317.617577,
-  "bookApy": 0.048532530735467726,
+  "vaultUsd": 317.618334,
+  "bookApy": 0.04852391675307505,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $0.00 below 1x cost $0.02 = $0.02",
     "actions": 4,
-    "movedAmount": 39.830836
+    "movedAmount": 39.837184
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "hold: moving 0.00 USDC to hyperlend (6.12% vs 4.43%) earns 0.000/week, below 1x cost 0.004",
+    "note": "hold: moving 0.00 USDC to hyperlend (6.09% vs 4.43%) earns 0.000/week, below 1x cost 0.004",
     "idleUsdc": 20.224503,
-    "felixUsdc": 60.908419,
+    "felixUsdc": 60.908551,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 9.0h ago"
+    "note": "senior accrued 9.4h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.6027161431308319,
-      "rate": 0.04917640235093493
+      "share": 0.6027161612150513,
+      "rate": 0.04916652468917967
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.06629710231685321,
-      "rate": 0.04992692207479879
+      "share": 0.06629710487682364,
+      "rate": 0.04991350416538271
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.13288578484433186,
-      "rate": 0.050523609884675774
+      "share": 0.13288579556619673,
+      "rate": 0.050529723718323656
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.027398606469439823,
+      "share": 0.027398607285686473,
       "rate": 0.04912025875021707
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16995043381997715,
-      "rate": 0.044268276081041495
+      "share": 0.1699504002813641,
+      "rate": 0.04425307433190033
     },
     {
       "label": "Idle USDC",
-      "share": 0.0007519325670065168,
+      "share": 0.00075193077487775,
       "rate": 0
     }
   ]
