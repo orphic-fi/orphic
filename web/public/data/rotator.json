@@ -1,8 +1,8 @@
 {
-  "runAt": "2026-12-17T19:17:20.789Z",
+  "runAt": "2026-12-17T20:17:07.005Z",
   "mode": "live",
-  "vaultUsd": 317.789062,
-  "bookApy": 0.11264866347767687,
+  "vaultUsd": 317.792897,
+  "bookApy": 0.11167175296477684,
   "decision": {
     "move": false,
     "reason": "no deltas above the dust threshold",
@@ -11,14 +11,14 @@
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 60.94 USDC (10.29%), HyperLend 0.00 USDC (5.92%), idle 20.22 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 60.94 USDC (10.30%), HyperLend 0.00 USDC (6.59%), idle 20.22 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 20.224503,
-    "felixUsdc": 60.939592,
+    "felixUsdc": 60.940271,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 1.0h ago"
+    "note": "senior accrued 2.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.5345125157265482,
-      "rate": 0.13316895937265383
+      "share": 0.5345136427010828,
+      "rate": 0.1316504176368701
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.1018035636481409,
-      "rate": 0.11359170806627429
+      "share": 0.10180358121723533,
+      "rate": 0.11268933860459895
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.13780351571697583,
-      "rate": 0.03832123243757261
+      "share": 0.13780244433845856,
+      "rate": 0.03843328183936231
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.053454722113752295,
-      "rate": 0.13362390031491148
+      "share": 0.053454835398665315,
+      "rate": 0.13142329671750286
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.1699456603701483,
-      "rate": 0.10285945666997127
+      "share": 0.16994550070135772,
+      "rate": 0.10302843846037599
     },
     {
       "label": "Idle USDC",
-      "share": 0.002480025571175889,
+      "share": 0.0024799956432002947,
       "rate": 0
     }
   ]
