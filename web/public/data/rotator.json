@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-19T19:44:55.099Z",
+  "runAt": "2026-12-19T21:17:07.151Z",
   "mode": "live",
-  "vaultUsd": 317.918359,
-  "bookApy": 0.05190135401856441,
+  "vaultUsd": 317.921192,
+  "bookApy": 0.052240702096084765,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $-0.00 is not positive",
     "actions": 2,
-    "movedAmount": 13.947104
+    "movedAmount": 14.645537
   },
   "juniorIdle": {
-    "action": "move",
-    "note": "put 60.95 USDC of idle to work in HyperLend (7.10%), reserve 5.00 USDC stays idle: approve 60.95 USDC to felix; deposit 60.95 USDC to Felix",
-    "idleUsdc": 81.186675,
-    "felixUsdc": 0,
+    "action": "hold",
+    "note": "hold: moving 0.00 USDC to hyperlend (7.19% vs 4.92%) earns 0.000/week, below 1x cost 0.004",
+    "idleUsdc": 20.237335,
+    "felixUsdc": 60.949853,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 1.0h ago"
+    "note": "senior accrued 2.5h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.5370192005803603,
-      "rate": 0.05444142238229839
+      "share": 0.5370194069981972,
+      "rate": 0.054394291689791326
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.10180459883413025,
-      "rate": 0.055317996560869394
+      "share": 0.10180465100923501,
+      "rate": 0.05525950988472828
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.13777784692201434,
-      "rate": 0.04316168708366536
+      "share": 0.13777764144769564,
+      "rate": 0.0433086244126377
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.05345795081938001,
-      "rate": 0.05086513882084832
+      "share": 0.05345798086967414,
+      "rate": 0.057596929202493714
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16994040284411507,
-      "rate": 0.04923942687389298
+      "share": 0.169940319675198,
+      "rate": 0.04918350783727274
     }
   ]
 }
