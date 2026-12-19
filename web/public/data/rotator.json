@@ -1,21 +1,24 @@
 {
-  "runAt": "2026-12-19T18:46:13.802Z",
+  "runAt": "2026-12-19T19:44:55.099Z",
   "mode": "live",
-  "vaultUsd": 317.916549,
-  "bookApy": 0.05445388062526541,
+  "vaultUsd": 317.918359,
+  "bookApy": 0.05190135401856441,
   "decision": {
     "move": false,
-    "reason": "projected weekly gain $0.00 below 1x cost $0.01 = $0.01",
-    "actions": 3,
-    "movedAmount": 18.693178
+    "reason": "projected weekly gain $-0.00 is not positive",
+    "actions": 2,
+    "movedAmount": 13.947104
   },
   "juniorIdle": {
-    "action": "skipped",
-    "note": "settle tick: rotation deferred to the next hour"
+    "action": "move",
+    "note": "put 60.95 USDC of idle to work in HyperLend (7.10%), reserve 5.00 USDC stays idle: approve 60.95 USDC to felix; deposit 60.95 USDC to Felix",
+    "idleUsdc": 81.186675,
+    "felixUsdc": 0,
+    "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 12.5h ago"
+    "note": "senior accrued 1.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -25,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.537019077921609,
-      "rate": 0.054131452325335616
+      "share": 0.5370192005803603,
+      "rate": 0.05444142238229839
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.10180456507157166,
-      "rate": 0.055075508893968984
+      "share": 0.10180459883413025,
+      "rate": 0.055317996560869394
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.13777798022084092,
-      "rate": 0.04317426377166045
+      "share": 0.13777784692201434,
+      "rate": 0.04316168708366536
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.05345792175166069,
-      "rate": 0.10278534311026365
+      "share": 0.05345795081938001,
+      "rate": 0.05086513882084832
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16994045503431784,
-      "rate": 0.04904168398889999
+      "share": 0.16994040284411507,
+      "rate": 0.04923942687389298
     }
   ]
 }
