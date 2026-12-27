@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-27T08:17:08.255Z",
+  "runAt": "2026-12-27T09:17:06.784Z",
   "mode": "live",
-  "vaultUsd": 318.348108,
-  "bookApy": 0.05615484031881236,
+  "vaultUsd": 318.350092,
+  "bookApy": 0.05610493314630751,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $0.00 below 1x cost $0.01 = $0.01",
     "actions": 3,
-    "movedAmount": 26.636713
+    "movedAmount": 26.530587
   },
   "juniorIdle": {
     "action": "hold",
     "note": "at target: Felix 61.01 USDC (5.07%), HyperLend 0.00 USDC (4.09%), idle 20.25 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.012807,
+    "felixUsdc": 61.013152,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 7.7h ago"
+    "note": "senior accrued 8.7h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.5577537749965203,
-      "rate": 0.05674860164842867
+      "share": 0.557753810858016,
+      "rate": 0.056746967527724124
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.0884850366379435,
-      "rate": 0.05677944363038879
+      "share": 0.08848504117913054,
+      "rate": 0.0567777392762898
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.12586838116217106,
-      "rate": 0.059751747175232205
+      "share": 0.12586842915063456,
+      "rate": 0.059468423258416434
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.055829460120428914,
-      "rate": 0.059782313650340035
+      "share": 0.055829482844942914,
+      "rate": 0.059556117101493666
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16992976757380318,
-      "rate": 0.050729736834130935
+      "share": 0.16992966975489363,
+      "rate": 0.05072646189429451
     },
     {
       "label": "Idle USDC",
-      "share": 0.0021335795091328136,
+      "share": 0.00213356621238231,
       "rate": 0
     }
   ]
