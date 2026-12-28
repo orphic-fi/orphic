@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-28T16:20:44.301Z",
+  "runAt": "2026-12-28T17:17:11.419Z",
   "mode": "live",
-  "vaultUsd": 318.413193,
-  "bookApy": 0.07933081910437297,
+  "vaultUsd": 318.415126,
+  "bookApy": 0.057325917150406566,
   "decision": {
     "move": false,
-    "reason": "projected weekly gain $-0.01 is not positive",
+    "reason": "projected weekly gain $-0.00 is not positive",
     "actions": 3,
-    "movedAmount": 17.154482
+    "movedAmount": 21.910915
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 61.02 USDC (7.59%), HyperLend 0.00 USDC (4.09%), idle 20.25 USDC for a reserve of 5.00 USDC",
+    "note": "hold: moving 0.00 USDC to hyperlend (5.40% vs 5.34%) earns 0.000/week, below 1x cost 0.004",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.024431,
+    "felixUsdc": 61.024777,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 19.1h ago"
+    "note": "senior accrued 20.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.5577593419629444,
-      "rate": 0.08538035259386256
+      "share": 0.5577594891016578,
+      "rate": 0.059923825719119535
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.08848516838936382,
-      "rate": 0.08899371034943616
+      "share": 0.0884852028040904,
+      "rate": 0.060097767410986824
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.12586487269074936,
-      "rate": 0.04872322279840332
+      "share": 0.1258647492770177,
+      "rate": 0.04872037585226203
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.055830073598740614,
-      "rate": 0.0861993056436917
+      "share": 0.05583009583533415,
+      "rate": 0.06048986348850785
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16992739996172207,
-      "rate": 0.0758526910271308
+      "share": 0.1699273325350756,
+      "rate": 0.05340952919407104
     },
     {
       "label": "Idle USDC",
-      "share": 0.002133143396479806,
+      "share": 0.0021331304468243132,
       "rate": 0
     }
   ]
