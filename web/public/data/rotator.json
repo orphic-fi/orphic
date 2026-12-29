@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-29T13:53:47.229Z",
+  "runAt": "2026-12-29T15:17:10.223Z",
   "mode": "live",
-  "vaultUsd": 318.466572,
-  "bookApy": 0.07441035620776665,
+  "vaultUsd": 318.469387,
+  "bookApy": 0.05693922990708359,
   "decision": {
     "move": false,
-    "reason": "projected weekly gain $-0.01 is not positive",
+    "reason": "projected weekly gain $-0.00 is not positive",
     "actions": 3,
-    "movedAmount": 17.576557
+    "movedAmount": 22.008814
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 61.03 USDC (7.16%), HyperLend 0.00 USDC (4.06%), idle 20.25 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 61.03 USDC (5.33%), HyperLend 0.00 USDC (4.77%), idle 20.25 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.034105,
+    "felixUsdc": 61.034612,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 16.6h ago"
+    "note": "senior accrued 18.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.5577667159365159,
-      "rate": 0.07984865960791901
+      "share": 0.557766919681985,
+      "rate": 0.05939992967129977
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.08848560721154747,
-      "rate": 0.08016761296357292
+      "share": 0.08848564461864587,
+      "rate": 0.05929124257341672
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.12585855321732167,
-      "rate": 0.04852184114313978
+      "share": 0.125858385879959,
+      "rate": 0.04842321864397022
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.05583048446290306,
-      "rate": 0.08083158706255589
+      "share": 0.0558305216318955,
+      "rate": 0.06109262905081935
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.169925853316875,
-      "rate": 0.07156060143798708
+      "share": 0.16992576118470062,
+      "rate": 0.05329497268156836
     },
     {
       "label": "Idle USDC",
-      "share": 0.002132785854836909,
+      "share": 0.002132767002813994,
       "rate": 0
     }
   ]
