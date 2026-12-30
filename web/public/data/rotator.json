@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-30T20:42:58.600Z",
+  "runAt": "2026-12-30T22:17:10.513Z",
   "mode": "live",
-  "vaultUsd": 318.548055,
-  "bookApy": 0.054818861971166526,
+  "vaultUsd": 318.5511,
+  "bookApy": 0.05478288734192097,
   "decision": {
     "move": false,
-    "reason": "projected weekly gain $0.00 below 1x cost $0.01 = $0.01",
+    "reason": "projected weekly gain $0.00 below 1x cost $0.14 = $0.14",
     "actions": 3,
-    "movedAmount": 10.969881
+    "movedAmount": 11.000539
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "hold: moving 0.01 USDC to hyperlend (5.27% vs 4.99%) earns 0.000/week, below 1x cost 0.004",
+    "note": "hold: moving 0.01 USDC to hyperlend (5.03% vs 4.99%) earns 0.000/week, below 1x cost 0.067",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.04874,
+    "felixUsdc": 61.049272,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 5.4h ago"
+    "note": "senior accrued 7.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.440402999792292,
-      "rate": 0.05570928348855038
+      "share": 0.44040306876981433,
+      "rate": 0.05568878711213454
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.11114127191892602,
-      "rate": 0.056325189000249076
+      "share": 0.11114130197635481,
+      "rate": 0.05628791505864318
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.22270137860361447,
-      "rate": 0.0552207845469082
+      "share": 0.22270139390509086,
+      "rate": 0.05513099081918417
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.055831227724809064,
-      "rate": 0.058110929510283044
+      "share": 0.0558312590978339,
+      "rate": 0.05813076425081544
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16992312196035855,
-      "rate": 0.049917420167152914
+      "share": 0.1699229793901198,
+      "rate": 0.049894370989151046
     }
   ]
 }
