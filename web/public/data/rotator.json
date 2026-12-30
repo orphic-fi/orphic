@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-30T17:56:36.304Z",
+  "runAt": "2026-12-30T19:17:05.470Z",
   "mode": "live",
-  "vaultUsd": 318.542626,
-  "bookApy": 0.05603354791681686,
+  "vaultUsd": 318.545256,
+  "bookApy": 0.05532451327654558,
   "decision": {
     "move": false,
-    "reason": "projected weekly gain $0.00 below 1x cost $0.01 = $0.01",
-    "actions": 3,
-    "movedAmount": 9.391278
+    "reason": "projected weekly gain $-0.00 is not positive",
+    "actions": 4,
+    "movedAmount": 11.855557
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "hold: moving 0.01 USDC to hyperlend (5.34% vs 5.00%) earns 0.000/week, below 1x cost 0.004",
+    "note": "hold: moving 0.01 USDC to hyperlend (5.24% vs 5.00%) earns 0.000/week, below 1x cost 0.004",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.047797,
+    "felixUsdc": 61.048253,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 2.7h ago"
+    "note": "senior accrued 4.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.44040293998204183,
-      "rate": 0.05580443527336498
+      "share": 0.440402964280843,
+      "rate": 0.0557743786396161
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.11114123859831557,
-      "rate": 0.056259421431508645
+      "share": 0.11114125334831546,
+      "rate": 0.05634316145655391
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.2227012563147514,
-      "rate": 0.06005074834627186
+      "share": 0.22270132002844834,
+      "rate": 0.05729813535655874
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.05583117155567117,
-      "rate": 0.059857879586284336
+      "share": 0.05583120346328435,
+      "rate": 0.05810098047947949
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16992339354922,
-      "rate": 0.04995813676303296
+      "share": 0.16992325887910883,
+      "rate": 0.04999341482293427
     }
   ]
 }
