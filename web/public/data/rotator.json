@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-31T07:11:50.165Z",
+  "runAt": "2026-12-31T08:17:08.533Z",
   "mode": "live",
-  "vaultUsd": 318.568997,
-  "bookApy": 0.05653067087477825,
+  "vaultUsd": 318.571171,
+  "bookApy": 0.05641143088474775,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $0.00 below 1x cost $0.01 = $0.01",
-    "actions": 3,
-    "movedAmount": 11.612151
+    "actions": 4,
+    "movedAmount": 13.282724
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 61.05 USDC (5.18%), HyperLend 0.00 USDC (4.38%), idle 20.25 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 61.05 USDC (5.19%), HyperLend 0.00 USDC (4.40%), idle 20.25 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.052369,
+    "felixUsdc": 61.052752,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 15.9h ago"
+    "note": "senior accrued 17.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.44040317583069766,
-      "rate": 0.057868597918666685
+      "share": 0.44040324665787167,
+      "rate": 0.05788195992855238
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.11114137387323977,
-      "rate": 0.058305275458088085
+      "share": 0.11114139703495016,
+      "rate": 0.05833608714327738
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.22270199758327394,
-      "rate": 0.05563834710278284
+      "share": 0.22270197826532145,
+      "rate": 0.05564477067886489
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.05583140282794059,
-      "rate": 0.06025801413276543
+      "share": 0.05583142047715297,
+      "rate": 0.057890181768942714
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16992204988484802,
-      "rate": 0.05184711257514238
+      "share": 0.16992195756470382,
+      "rate": 0.05186017229784115
     }
   ]
 }
