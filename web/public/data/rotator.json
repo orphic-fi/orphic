@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-31T11:17:17.840Z",
+  "runAt": "2026-12-31T12:17:13.798Z",
   "mode": "live",
-  "vaultUsd": 318.577495,
-  "bookApy": 0.06206966722951869,
+  "vaultUsd": 318.579596,
+  "bookApy": 0.05864615495192072,
   "decision": {
     "move": false,
-    "reason": "projected weekly gain $0.00 below 1x cost $0.05 = $0.05",
+    "reason": "projected weekly gain $0.00 below 1x cost $0.01 = $0.01",
     "actions": 3,
-    "movedAmount": 11.541165
+    "movedAmount": 12.609036
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 61.05 USDC (6.44%), HyperLend 0.00 USDC (4.07%), idle 20.25 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 61.05 USDC (5.47%), HyperLend 0.00 USDC (4.05%), idle 20.25 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.053854,
+    "felixUsdc": 61.054229,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 20.0h ago"
+    "note": "senior accrued 21.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.4404034252325325,
-      "rate": 0.0572152609247985
+      "share": 0.44040352477564193,
+      "rate": 0.0607541444292795
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.11114141003588468,
-      "rate": 0.08707115035461664
+      "share": 0.11114143355244885,
+      "rate": 0.06115270341049882
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.222702071280961,
-      "rate": 0.05287822131047546
+      "share": 0.22270200254758313,
+      "rate": 0.05537563072306432
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.055831442205294506,
-      "rate": 0.08016117066554784
+      "share": 0.05583146323030681,
+      "rate": 0.06197741490467098
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.1699216512453273,
-      "rate": 0.06440060263061059
+      "share": 0.1699215758940193,
+      "rate": 0.05473503181236021
     }
   ]
 }
