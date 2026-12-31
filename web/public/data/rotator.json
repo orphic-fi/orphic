@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-31T19:17:08.822Z",
+  "runAt": "2026-12-31T20:16:56.307Z",
   "mode": "live",
-  "vaultUsd": 318.593779,
-  "bookApy": 0.057090441815633323,
+  "vaultUsd": 318.595793,
+  "bookApy": 0.05714032625940543,
   "decision": {
     "move": false,
-    "reason": "projected weekly gain $-0.00 is not positive",
-    "actions": 4,
-    "movedAmount": 11.469795
+    "reason": "projected weekly gain $0.00 below 1x cost $0.01 = $0.01",
+    "actions": 3,
+    "movedAmount": 9.851816
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "hold: moving 0.01 USDC to hyperlend (5.34% vs 5.13%) earns 0.000/week, below 1x cost 0.004",
+    "note": "hold: moving 0.01 USDC to hyperlend (5.33% vs 5.13%) earns 0.000/week, below 1x cost 0.004",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.056694,
+    "felixUsdc": 61.057041,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 4.0h ago"
+    "note": "senior accrued 5.0h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.44040370920111405,
-      "rate": 0.05728703547875293
+      "share": 0.4404037187019603,
+      "rate": 0.05730835382099121
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.11114151415994848,
-      "rate": 0.05770153950290019
+      "share": 0.11114152094280794,
+      "rate": 0.057707332665817936
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.22270237737441825,
-      "rate": 0.06029096430963054
+      "share": 0.2227024542034678,
+      "rate": 0.06019251682456859
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.05583152959179407,
-      "rate": 0.05921333581024572
+      "share": 0.05583154388984665,
+      "rate": 0.060279557190429885
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16992086967272516,
-      "rate": 0.05128899264850994
+      "share": 0.16992076226191724,
+      "rate": 0.051302214758380885
     }
   ]
 }
