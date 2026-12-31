@@ -1,24 +1,24 @@
 {
-  "runAt": "2026-12-31T01:17:17.782Z",
+  "runAt": "2026-12-31T01:38:50.670Z",
   "mode": "live",
-  "vaultUsd": 318.557069,
-  "bookApy": 0.05683837636547817,
+  "vaultUsd": 318.557791,
+  "bookApy": 0.056750571440673324,
   "decision": {
     "move": false,
-    "reason": "projected weekly gain $0.00 below 1x cost $0.02 = $0.02",
+    "reason": "projected weekly gain $0.00 below 1x cost $0.01 = $0.01",
     "actions": 3,
-    "movedAmount": 9.424963
+    "movedAmount": 9.881085
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 61.05 USDC (5.08%), HyperLend 0.00 USDC (4.70%), idle 20.25 USDC for a reserve of 5.00 USDC",
+    "note": "at target: Felix 61.05 USDC (5.09%), HyperLend 0.00 USDC (4.72%), idle 20.25 USDC for a reserve of 5.00 USDC",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.050309,
+    "felixUsdc": 61.050433,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 10.0h ago"
+    "note": "senior accrued 10.4h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,28 +28,28 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.44040314484435433,
-      "rate": 0.05667727052469548
+      "share": 0.4404031449351682,
+      "rate": 0.05694336617565492
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.11114133524376442,
-      "rate": 0.05714399158128211
+      "share": 0.11114133761682193,
+      "rate": 0.057230796804097823
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.2227015436282784,
-      "rate": 0.06079845335597818
+      "share": 0.22270157253821488,
+      "rate": 0.05977869516632442
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.05583129596160367,
-      "rate": 0.060163892794841314
+      "share": 0.05583130440529706,
+      "rate": 0.05991971185196582
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16992268032199906,
-      "rate": 0.05077327597433007
+      "share": 0.16992264050449796,
+      "rate": 0.05092683039903185
     }
   ]
 }
