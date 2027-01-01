@@ -1,24 +1,24 @@
 {
-  "runAt": "2027-01-01T11:17:09.748Z",
+  "runAt": "2027-01-01T11:45:15.424Z",
   "mode": "live",
-  "vaultUsd": 318.628563,
-  "bookApy": 0.055656106910801646,
+  "vaultUsd": 318.629486,
+  "bookApy": 0.05565165903683448,
   "decision": {
     "move": false,
     "reason": "projected weekly gain $-0.00 is not positive",
     "actions": 4,
-    "movedAmount": 33.98673
+    "movedAmount": 33.981019
   },
   "juniorIdle": {
     "action": "hold",
-    "note": "at target: Felix 61.06 USDC (5.15%), HyperLend 0.00 USDC (5.14%), idle 20.25 USDC for a reserve of 5.00 USDC",
+    "note": "hold: moving 0.01 USDC to hyperlend (5.28% vs 5.15%) earns 0.000/week, below 1x cost 0.004",
     "idleUsdc": 20.252102,
-    "felixUsdc": 61.062878,
+    "felixUsdc": 61.063042,
     "hyperlendUsdc": 0
   },
   "juniorAccrue": {
     "called": false,
-    "note": "senior accrued 9.0h ago"
+    "note": "senior accrued 9.5h ago"
   },
   "juniorSync": {
     "called": false,
@@ -28,32 +28,32 @@
   "allocation": [
     {
       "label": "kHYPE/USDC 62.5%",
-      "share": 0.5934128887246056,
+      "share": 0.5934129429565724,
       "rate": 0.05753246199035856
     },
     {
       "label": "kHYPE/USDC 77%",
-      "share": 0.0739135555778783,
-      "rate": 0.057932999611905345
+      "share": 0.07391356429580406,
+      "rate": 0.05791432058104777
     },
     {
       "label": "WHYPE/USDC 77%",
-      "share": 0.1299511682510397,
-      "rate": 0.05007229019218941
+      "share": 0.1299511339010226,
+      "rate": 0.05007176349697817
     },
     {
       "label": "UBTC/USDC 77%",
-      "share": 0.03272301422644272,
-      "rate": 0.060480431730583824
+      "share": 0.03272302300358982,
+      "rate": 0.060451057372504925
     },
     {
       "label": "Felix USDC v1.1",
-      "share": 0.16991953103714685,
-      "rate": 0.05148033172080088
+      "share": 0.16991949389140967,
+      "rate": 0.0514683372081169
     },
     {
       "label": "Idle USDC",
-      "share": 0.00007984532133737176,
+      "share": 0.00007984509004292214,
       "rate": 0
     }
   ]
